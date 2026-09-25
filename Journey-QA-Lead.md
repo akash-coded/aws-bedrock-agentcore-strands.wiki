@@ -12,7 +12,7 @@ This page is the walk. For the standing definition of the job — what you own, 
 
 ---
 
-You own the two gates nobody else in the room can judge: **behaviour** — does it meet the spec? — and **expansion** — have we earned wider use? The craft does not change. Test plans from requirements, regression suites, exploratory testing and a sign-off before release are all still the job.
+You own the two gates nobody else in the room can judge: **behaviour**: does it meet the spec?, and **expansion**, have we earned wider use? The craft does not change. Test plans from requirements, regression suites, exploratory testing and a sign-off before release are all still the job.
 
 What changes is that half of what you test is right *a share of the time*. So a pass becomes a measured share with a margin on it, per slice, against a bar somebody derived from two money figures. And one suite becomes four, because the four things that now go wrong fail in four different ways: exact work fails loudly, best-guess work fails **fluently**, a missing boundary fails silently until money moves, and drift fails with no deploy and no error at all.
 
@@ -45,8 +45,8 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 | Yours to own | Not yours — stop signing these |
 | --- | --- |
-| The **behaviour** gate — does it meet the spec, per slice, with the lower bound? | The **bar** itself — the PM derives it from damage and saving; you make it executable and refuse to gate without it |
-| The **expansion** gate — have we earned wider use? | The **intent** and **plan** gates. You are consulted; your name on them dilutes the two that are yours |
+| The **behaviour** gate (does it meet the spec, per slice, with the lower bound? | The **bar** itself: the PM derives it from damage and saving; you make it executable and refuse to gate without it |
+| The **expansion** gate) have we earned wider use? | The **intent** and **plan** gates. You are consulted; your name on them dilutes the two that are yours |
 | The golden set: which cases count, what each one expects, and the slice it belongs to | The fix. You name the defect and the proof it owes; engineering chooses how to close it |
 | The checker for each kind of step, and the judge's own measured accuracy | Model, temperature, prompt wording. You assert on behaviour and on tool calls, never on how the answer was reached |
 | The injection suite, and the weekly run that keeps it a regression test rather than a launch check |  |
@@ -54,7 +54,7 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 ## How to use a model in this role
 
-> Use a model for the **volume**, never for the verdict. It will turn a redacted ticket export into three hundred candidate cases, cluster forty shadow disagreements into four themes, and write the harness that runs them — all work that used to price this role out of doing its job properly. What it must not do is decide what counts as right, or grade its own family of outputs and hand you the number unlabelled. A judge model is a measuring instrument with an unknown error until you calibrate it against human labels, so calibrate it and report that figure like any other score. Where a step below says *do not delegate*, that is a judgement with your name on a gate.
+> Use a model for the **volume**, never for the verdict. It will turn a redacted ticket export into three hundred candidate cases, cluster forty shadow disagreements into four themes, and write the harness that runs them, all work that used to price this role out of doing its job properly. What it must not do is decide what counts as right, or grade its own family of outputs and hand you the number unlabelled. A judge model is a measuring instrument with an unknown error until you calibrate it against human labels, so calibrate it and report that figure like any other score. Where a step below says *do not delegate*, that is a judgement with your name on a gate.
 
 ---
 
@@ -66,7 +66,7 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 *P0, the day the architect's step map exists and before a single test is written*
 
-Three kinds of step live inside one feature and each owes a different kind of evidence. **Exact** work — the fare arithmetic — owes a unit test, green or red, and it fails loudly. **Best-guess** work — which alternative suits this passenger — owes a measured share per slice, and it fails *fluently*: confident, well-worded and wrong. **Consequential** work — the refund — owes a required confirmation, and it fails silently until money moves. Get the tags right and the test plan writes itself; get them wrong and you will prove the wrong thing thoroughly.
+Three kinds of step live inside one feature and each owes a different kind of evidence. **Exact** work, the fare arithmetic, owes a unit test, green or red, and it fails loudly. **Best-guess** work, which alternative suits this passenger, owes a measured share per slice, and it fails *fluently*: confident, well-worded and wrong. **Consequential** work, the refund, owes a required confirmation, and it fails silently until money moves. Get the tags right and the test plan writes itself; get them wrong and you will prove the wrong thing thoroughly.
 
 **What you actually do**
 
@@ -105,7 +105,7 @@ _Owner: <name> · Source: the architect's step map <version> · <date>_
 | # | Step | Kind | The proof it owes | Fails how |
 |---|------|------|-------------------|-----------|
 | 1 | <fare difference> | exact | a unit test, green or red | loudly, in CI |
-| 2 | <choose the alternative> | best-guess | measured share on <slice>, vs its bar | **fluently** — confident and wrong |
+| 2 | <choose the alternative> | best-guess | measured share on <slice>, vs its bar | **fluently**: confident and wrong |
 | 3 | <issue the refund> | consequential | over-cap raises AND no-confirm raises | silently, until money moves |
 | 4 | | | | |
 
@@ -124,7 +124,7 @@ A step you want to give two tags is two steps. Send it back to the map.
 **The hold is the lever.** It lowers the damage, so it lowers the bar. Shipping at 71%
 with a person confirming the charge beats waiting for a 98% you will never reach.
 
-## Consequential steps — the two tests
+## Consequential steps: the two tests
 | Tool | Cap, in the signature | Who mints the token | over-cap raises | no-confirm raises |
 |------|----------------------|---------------------|-----------------|-------------------|
 | <issue_refund> | $<n> | <the approver's screen> | | |
@@ -135,7 +135,7 @@ be talked past a sentence.
 
 ## Where the numbers came from
 - Saving per right case: <source, date>
-- Damage per wrong case: <source — the leak as well as the transaction>
+- Damage per wrong case: <source: the leak as well as the transaction>
 - Agreed with <PM name> on <date>
 
 ## Open
@@ -155,11 +155,11 @@ For EVERY step below, output one row:
 | # | Step | Kind | Proof it owes | How it fails | Why this kind |
 
 Kinds, and only these three:
-- EXACT — published, unambiguous criteria. Arithmetic, schema, eligibility.
+- EXACT: published, unambiguous criteria. Arithmetic, schema, eligibility.
   Proof: a unit test. Fails loudly.
-- BEST-GUESS — two competent people could differ. Proof: a measured share on real
+- BEST-GUESS: two competent people could differ. Proof: a measured share on real
   cases, per slice, against a bar. Fails fluently: confident and wrong.
-- CONSEQUENTIAL — it moves money, changes an identity, or makes a commitment.
+- CONSEQUENTIAL: it moves money, changes an identity, or makes a commitment.
   Proof: over-cap raises AND no-confirmation raises. Fails silently until money moves.
 
 RULES:
@@ -231,7 +231,7 @@ ARCHITECTURE NOTES:
 
 **Worked example · SkyWays · four bars, and the one that moved**
 
-> Four slices, four derived bars. Same-day lookup saves $4 and a wrong one costs $4, so N is 1 and the bar is **50%**. Codeshare saves $9 and costs $36, so N is 4 and the bar is **80%**. An unheld refund saves $12 and costs $600 — N of 50, a bar of **98%**, which nobody was ever going to reach. The fourth row is the one that changed the product: the same refund with a named approver has $30 of damage rather than $600, so N falls to 2.5 and the bar falls to **71%**. The team had spent three weeks trying to raise a score. The cheaper move was to lower the damage, and it was visible the moment both rows sat in the same table.
+> Four slices, four derived bars. Same-day lookup saves $4 and a wrong one costs $4, so N is 1 and the bar is **50%**. Codeshare saves $9 and costs $36, so N is 4 and the bar is **80%**. An unheld refund saves $12 and costs $600. N of 50, a bar of **98%**, which nobody was ever going to reach. The fourth row is the one that changed the product: the same refund with a named approver has $30 of damage rather than $600, so N falls to 2.5 and the bar falls to **71%**. The team had spent three weeks trying to raise a score. The cheaper move was to lower the damage, and it was visible the moment both rows sat in the same table.
 
 **Pitfalls**
 
@@ -239,7 +239,7 @@ ARCHITECTURE NOTES:
 - Chasing the unheld bar. A 98% bar on refunds is unreachable and the held version is 71%, so three weeks spent on the score is three weeks not spent on the one-line change that moves the bar.
 - Accepting one test on a consequential step. Over-cap and no-confirmation are different holes, and the $2,000 on day 82 went through both of them at once.
 
-**Done when** — Every step on the architect's map has a tag, the proof that tag owes, and — where it is best-guess — a bar with the two money figures it was derived from written beside it.
+**Done when** — Every step on the architect's map has a tag, the proof that tag owes, and, where it is best-guess, a bar with the two money figures it was derived from written beside it.
 
 ---
 
@@ -249,14 +249,14 @@ ARCHITECTURE NOTES:
 
 *P1, alongside the spec, before the first model output is scored*
 
-The golden set is the acceptance bar made executable: real historical cases with the expected outcome, one per line, tagged by slice, re-scored on every change. **Fifty cases to start, five hundred to trust.** The judgement in it is yours and it is the whole value — engineering makes it runnable, but somebody has to decide what counts as right. The part everyone gets wrong is the sampling: a set drawn in proportion to traffic is representative of traffic and not of risk, so you oversample the rare hard slice deliberately.
+The golden set is the acceptance bar made executable: real historical cases with the expected outcome, one per line, tagged by slice, re-scored on every change. **Fifty cases to start, five hundred to trust.** The judgement in it is yours and it is the whole value, engineering makes it runnable, but somebody has to decide what counts as right. The part everyone gets wrong is the sampling: a set drawn in proportion to traffic is representative of traffic and not of risk, so you oversample the rare hard slice deliberately.
 
 **What you actually do**
 
 1. **Pull the cases from real history, redacted** — Ticket exports, call logs, the disruption that made the news internally. Invented cases test the shape of your own expectations, which is the one thing you already know.
 2. **Write the expected outcome, not the expected wording** — An action and a reason code, not a sentence. A set that pins wording goes red at the next prompt edit for a reason that is not a defect, and a suite that cries wolf gets ignored within a month.
 3. **Tag every case with its slice** — The bar applies per slice, so an untagged case can only ever contribute to an average. Make a missing tag fail the harness rather than fall quietly into the overall number.
-4. **Oversample the rare hard slice, deliberately** — Codeshare is 11% of traffic, so a representative 500 gives you 55 codeshare cases — and proving 86% against an 80% bar takes 129. Stratify by slice and size each stratum from what its bar needs, not from what the traffic looks like.
+4. **Oversample the rare hard slice, deliberately** — Codeshare is 11% of traffic, so a representative 500 gives you 55 codeshare cases, and proving 86% against an 80% bar takes 129. Stratify by slice and size each stratum from what its bar needs, not from what the traffic looks like.
 5. **Include the cases the system currently fails** — A set built only from cases you already pass measures nothing and stays green forever. Roughly half the first set should be red the day you freeze it.
 6. **Include the abstentions and the refusals** — Sometimes the right answer is *I cannot tell* or *no*. Unless those are cases with expected outcomes, you are only ever measuring the agent's willingness to answer.
 7. **Version it in the repo and grow it from production** — It is a file reviewed like code, not a spreadsheet on somebody's drive. Every incident adds cases, which is what stops the same failure arriving twice.
@@ -267,8 +267,8 @@ The golden set is the acceptance bar made executable: real historical cases with
 | --- | --- |
 | **Claude Code** | Point it at a redacted export and have it emit candidate jsonl lines with a slice tag and the input fields filled from the record. Three hundred candidates in a morning is the difference between a fifty-case set and a five-hundred-case one.<br>⚠ It will fill the expected outcome from what the system actually did, which turns your golden set into a snapshot of current behaviour. Have it leave `expect` null and review every one. |
 | **Chat LLM** | Give it the slice list, each bar, and the case counts, and ask how many cases each slice needs to prove its bar at a plausible score. It turns the stratification into arithmetic. |
-| **Chat LLM (cheap tier)** | Generate paraphrase variants of a real case — same facts, different phrasing — to test that the agent is reading the situation rather than the wording.<br>⚠ Mark every generated line `"source":"synthetic"` and never let it count toward a slice's n. A bar proven on synthetic cases is proven against your own imagination. |
-| **Do not delegate** | The expected outcome. That single field is the judgement the entire set rests on, and it is the one thing a model cannot recover from the data — the data records what happened, not what should have. |
+| **Chat LLM (cheap tier)** | Generate paraphrase variants of a real case (same facts, different phrasing) to test that the agent is reading the situation rather than the wording.<br>⚠ Mark every generated line `"source":"synthetic"` and never let it count toward a slice's n. A bar proven on synthetic cases is proven against your own imagination. |
+| **Do not delegate** | The expected outcome. That single field is the judgement the entire set rests on, and it is the one thing a model cannot recover from the data, the data records what happened, not what should have. |
 
 **The artefact**
 
@@ -323,7 +323,7 @@ Write and run a script that emits one JSON object per line with EXACTLY this sha
 
 RULES:
 - `expect` is ALWAYS null. Do not infer the expected outcome from what the agent or the
-  desk actually did — that turns the set into a snapshot of current behaviour.
+  desk actually did, that turns the set into a snapshot of current behaviour.
 - Redact every passenger identifier: name, email, passport, card. Keep the PNR masked.
 - Assign the slice from the booking facts, not from the ticket's own category field.
 - Drop any row where you had to guess the slice, and list those separately at the end.
@@ -352,7 +352,7 @@ OUTPUT: one table.
 Then three lines:
 1. Which slice a representative sample would under-serve most, and by how much.
 2. Which slice is cheapest to prove per case curated.
-3. Any slice where the cases needed exceeds the history available — those need a hold to
+3. Any slice where the cases needed exceeds the history available, those need a hold to
    lower the bar, not more curation, and I need to know now.
 
 Show the arithmetic for one row so I can check it.
@@ -392,7 +392,7 @@ SLICE COUNTS AND CASE NOTES:
 
 **Worked example · SkyWays · fifty in an afternoon, five hundred by day forty-five**
 
-> The first set was fifty cases written in an afternoon from a redacted export of March disruptions, and twenty-four of them were red when it was frozen — which is what made it worth running. The sampling decision came next. Codeshare is 11% of traffic, so a representative five hundred would have held about **55** codeshare cases, and proving codeshare against an 80% bar needs **129** even at a comfortable 86%. So codeshare got its own file and grew to **500** cases while same-day stayed at 120. Same-day runs at 97% against a 50% bar, where the cases-needed formula returns less than one case — which is the formula saying the bar is not what constrains that slice. It kept its 120 anyway, for regression cover.
+> The first set was fifty cases written in an afternoon from a redacted export of March disruptions, and twenty-four of them were red when it was frozen, which is what made it worth running. The sampling decision came next. Codeshare is 11% of traffic, so a representative five hundred would have held about **55** codeshare cases, and proving codeshare against an 80% bar needs **129** even at a comfortable 86%. So codeshare got its own file and grew to **500** cases while same-day stayed at 120. Same-day runs at 97% against a 50% bar, where the cases-needed formula returns less than one case, which is the formula saying the bar is not what constrains that slice. It kept its 120 anyway, for regression cover.
 
 **Pitfalls**
 
@@ -414,7 +414,7 @@ SLICE COUNTS AND CASE NOTES:
 
 *P1, as each kind of step produces its first output*
 
-Three kinds of work, three kinds of checker. Arithmetic, schema and eligibility get an **exact check** written in code, because code does published rules perfectly and provably. A drafted message gets an **independent judge** against a rubric, run *after* the exact checks — running it first spends money grading outputs the schema check would have rejected for free. A category gets a **classifier** scored against the golden labels. And the drafter never grades itself, because a model that has seen its own reasoning grades the intention rather than the output.
+Three kinds of work, three kinds of checker. Arithmetic, schema and eligibility get an **exact check** written in code, because code does published rules perfectly and provably. A drafted message gets an **independent judge** against a rubric, run *after* the exact checks, running it first spends money grading outputs the schema check would have rejected for free. A category gets a **classifier** scored against the golden labels. And the drafter never grades itself, because a model that has seen its own reasoning grades the intention rather than the output.
 
 **What you actually do**
 
@@ -430,7 +430,7 @@ Three kinds of work, three kinds of checker. Arithmetic, schema and eligibility 
 
 | Tool | Use it for |
 | --- | --- |
-| **Claude Code** | Write the exact checks as ordinary tests — schema validation, fare recomputation from the source rules, tax and eligibility assertions. This is normal test code and it is the cheapest part of the harness to get right.<br>⚠ Make it recompute the expected value from the fare rules, not read it from the agent's own output. A check that derives the expected answer from the answer always passes. |
+| **Claude Code** | Write the exact checks as ordinary tests, schema validation, fare recomputation from the source rules, tax and eligibility assertions. This is normal test code and it is the cheapest part of the harness to get right.<br>⚠ Make it recompute the expected value from the fare rules, not read it from the agent's own output. A check that derives the expected answer from the answer always passes. |
 | **A judge model (an independent tier)** | Score drafted messages against the rubric, after the exact checks, on what survived them. It is genuinely good at tone, policy adherence and spotting a claim the source does not support.<br>⚠ It is a measuring instrument with an unknown error until you calibrate it. Do not put a judged score in front of a gate before you can say what the judge's agreement with human labels is, and on how many cases. |
 | **Chat LLM** | Turn a disagreement into a rubric diff: give it the case, the judge's verdict, the engineer's objection, and ask for the sentence the rubric is missing. |
 | **Do not delegate** | The human labels you calibrate the judge against. The entire point of that sample is that a person produced it; a model generating the ground truth for its own calibration measures nothing at all and produces a number that looks exactly like a real one. |
@@ -536,7 +536,7 @@ STEPS AND SOURCE RULES:
 
 </details>
 
-<details><summary><b>Prompt · The judge prompt itself</b> — Every judged run — this is the prompt the judge receives</summary>
+<details><summary><b>Prompt · The judge prompt itself</b> — Every judged run. This is the prompt the judge receives</summary>
 
 ```text
 You are an independent reviewer. You did not write the message below and you have no
@@ -546,9 +546,9 @@ You will see: the passenger's request, the agent's final message, the booking da
 the policy extract. You will NOT see the agent's reasoning, and you must not infer it.
 
 Score against EXACTLY these three criteria, each pass or fail:
-1. TONE — <the tone criterion from the rubric>
-2. POLICY — <the policy criterion, with the extract below>
-3. FALSE CLAIM — every factual statement is supported by the booking data supplied.
+1. TONE: <the tone criterion from the rubric>
+2. POLICY: <the policy criterion, with the extract below>
+3. FALSE CLAIM: every factual statement is supported by the booking data supplied.
    A hedged statement counts as a claim. <or: does not count - state which>
 
 RULES:
@@ -586,7 +586,7 @@ OUTPUT:
 1. Agreement: matches / n, as a percentage, with its 95% lower bound. Use the Wilson
    interval if n is under 100, and say which interval you used.
 2. A confusion breakdown: judge-fail/human-pass and judge-pass/human-fail, separately.
-   These are different problems — the first wastes engineering time, the second ships.
+   These are different problems, the first wastes engineering time, the second ships.
 3. For every disagreement, which criterion it turned on.
 4. Whichever criterion accounts for the most disagreements: the sentence the rubric is
    missing, written as a rubric line I can paste.
@@ -607,7 +607,7 @@ HUMAN LABELS:
 
 **Worked example · SkyWays · the judge was right and the rubric was the defect**
 
-> The judge marked a response as a false claim. Engineering said the response was correct and the judge was broken. Nobody argued about the case, which is the move: the rubric had never said whether *the partner usually allows this* counts as a claim, so both readings were defensible and the argument was unwinnable by design. Twenty judged cases went to a person for blind relabelling and the judge agreed on seventeen — 85%, whose Wilson lower bound at n=20 is **64%**, which is not a number you want underneath a behaviour gate. So two things shipped: rubric v1 with the hedged-statement boundary written down, and a hundred-case calibration sample before anyone quoted a judged score again.
+> The judge marked a response as a false claim. Engineering said the response was correct and the judge was broken. Nobody argued about the case, which is the move: the rubric had never said whether *the partner usually allows this* counts as a claim, so both readings were defensible and the argument was unwinnable by design. Twenty judged cases went to a person for blind relabelling and the judge agreed on seventeen, 85%, whose Wilson lower bound at n=20 is **64%**, which is not a number you want underneath a behaviour gate. So two things shipped: rubric v1 with the hedged-statement boundary written down, and a hundred-case calibration sample before anyone quoted a judged score again.
 
 **Pitfalls**
 
@@ -634,7 +634,7 @@ A proof nobody runs is a document. The harness turns the bar into a required che
 3. **Run the touched slice per pull request and the full set nightly** — This is the harness's own cost control. A full judged run on every one of nine daily pull requests costs roughly three times a nightly full run plus the touched slice, and the bill is what gets the harness disabled.
 4. **Widen the subset whenever the change touches what the model reads** — A diff in the prompt, the tools or the context layers runs the full set regardless of which slice it looks like it touches. Those three files affect every slice at once.
 5. **Fail the job on an untagged case, a missing bar, or a zero-case slice** — Each of those silently converts a per-slice gate into an average. Make the harness refuse rather than quietly do the wrong arithmetic.
-6. **Emit the report in the shape of the bar sheet** — Slice, score, n, lower bound, bar, verdict — and no overall number above the table. Whatever sits at the top of a report is the number people quote.
+6. **Emit the report in the shape of the bar sheet** — Slice, score, n, lower bound, bar, verdict, and no overall number above the table. Whatever sits at the top of a report is the number people quote.
 7. **Make a threshold change a reviewed commit of its own** — Never in the same commit as the code it would let through, and reviewed by someone who did not write it. A bar that can be lowered inside a feature branch is not a bar.
 
 **Where a model helps, and where it must not**
@@ -654,7 +654,7 @@ A proof nobody runs is a document. The harness turns the bar into a required che
 | Good looks like | One command locally, one job in CI, a non-zero exit on any slice below its bar, and a report in the shape of the bar sheet with no overall number above the per-slice table. |
 | Owner | QA lead, with engineering on the plumbing |
 
-<details><summary><b>Template · CI job — the harness, in order</b></summary>
+<details><summary><b>Template · CI job: the harness, in order</b></summary>
 
 ```yaml
 # .github/workflows/eval-harness.yml
@@ -768,7 +768,7 @@ and a verdict of PROVEN / UNPROVEN / FAILED:
 
 RULES:
 - Exit 1 if any slice is not PROVEN. Exit 2 on a malformed report, an untagged case, a
-  slice with no bar, or a slice with n = 0 — a configuration failure must not look like
+  slice with no bar, or a slice with n = 0, a configuration failure must not look like
   a content failure.
 - Print the per-slice table first. Do not print an overall number at all.
 - No network calls, no model calls.
@@ -807,7 +807,7 @@ for each line.
 
 **Worked example · SkyWays · prompt v7, and the bill that nearly killed the harness**
 
-> Prompt v7 improved same-day lookups by three points and regressed refunds by four, and the overall golden-set number went **up**. The per-slice gate rejected the merge in the time it took to run, and the engineer who wrote v7 found out the same afternoon rather than three weeks later from a passenger. The second fight was the bill. A full five-hundred-case judged run costs about $5; at nine pull requests a day, running it on every one is $45 a day. A nightly full run plus the touched slice — typically 120 cases, about $1.20 — costs $15.80 a day, roughly a third, and that arithmetic is the only reason the harness survived its first month.
+> Prompt v7 improved same-day lookups by three points and regressed refunds by four, and the overall golden-set number went **up**. The per-slice gate rejected the merge in the time it took to run, and the engineer who wrote v7 found out the same afternoon rather than three weeks later from a passenger. The second fight was the bill. A full five-hundred-case judged run costs about $5; at nine pull requests a day, running it on every one is $45 a day. A nightly full run plus the touched slice (typically 120 cases, about $1.20) costs $15.80 a day, roughly a third, and that arithmetic is the only reason the harness survived its first month.
 
 **Pitfalls**
 
@@ -843,7 +843,7 @@ A score is a point estimate from a sample, and the sample could have gone differ
 | --- | --- |
 | **Claude Code** | Build the readout: score, n, lower bound, bar, verdict, cases owed, per slice, straight from the harness report. Written once, run at every gate.<br>⚠ Check which interval it used. Asked for *the confidence interval*, a model reaches for the normal approximation at n=20, which is exactly where the normal approximation is worst and most flattering. |
 | **Chat LLM** | Turn the readout into the sentence you will actually say at the gate: the verdict, the number behind it and the one thing that would change it. |
-| **Chat LLM** | Price the three options for an unproven slice — more cases, a better score, or a hold — in days and in money, so the trade is visible rather than argued.<br>⚠ Paste the formulas into the prompt. Models do this arithmetic from memory badly and confidently, and it is the one set of numbers in your role that has to be right. |
+| **Chat LLM** | Price the three options for an unproven slice (more cases, a better score, or a hold) in days and in money, so the trade is visible rather than argued.<br>⚠ Paste the formulas into the prompt. Models do this arithmetic from memory badly and confidently, and it is the one set of numbers in your role that has to be right. |
 | **Do not delegate** | The verdict itself. Proven, failed and unproven are three different sentences with three different consequences, and choosing between them in front of the evidence is what the behaviour gate is. |
 
 **The artefact**
@@ -851,7 +851,7 @@ A score is a point estimate from a sample, and the sample could have gone differ
 | | |
 | --- | --- |
 | Produces | **Behaviour-gate readout** |
-| Good looks like | One row per slice — score, n, lower bound, bar, verdict — with the cases owed on every unproven row, and no overall number anywhere above the table. |
+| Good looks like | One row per slice (score, n, lower bound, bar, verdict) with the cases owed on every unproven row, and no overall number anywhere above the table. |
 | Owner | QA lead |
 
 <details><summary><b>Template · The readout script</b></summary>
@@ -933,7 +933,7 @@ RULES:
 - lower bound = p - 1.96 * sqrt(p*(1-p)/n). Under n = 100 use the Wilson interval instead,
   and mark which rows used which.
 - PROVEN only when the LOWER BOUND is at or above the bar. Never the point estimate.
-- FAILED when the score itself is at or below the bar — no sample size fixes that.
+- FAILED when the score itself is at or below the bar, no sample size fixes that.
 - UNPROVEN otherwise. Cases owed = 1.96^2 * p * (1-p) / (p - bar)^2, minus the cases held.
 - Flag any slice that got WORSE than the previous run, even where it still passes.
 - Do NOT compute an overall number. If I gave you one, ignore it.
@@ -964,7 +964,7 @@ Price all THREE routes to proven, using these formulas, and show the arithmetic:
 3. LOWER THE DAMAGE WITH A HOLD
    bar = N / (N + 1) where N = damage / saving. Recompute the bar for a damage of
    <damage with a named approver>. Then say whether the CURRENT score, at the CURRENT n,
-   clears the new bar — lower bound, not point estimate.
+   clears the new bar, lower bound, not point estimate.
 
 OUTPUT: a three-row table of route, cost, elapsed days, and what it gives up. Then name
 the route you would take and the one assumption that would change your answer.
@@ -974,7 +974,7 @@ the route you would take and the one assumption that would change your answer.
 
 **Worked example · SkyWays · day forty-five, 412 of 500**
 
-> The codeshare slice came back at **412 right out of 500**, which is 82.4% against a bar of 80, and the room read it as a pass. The 95% lower bound is **79.1%**, so it was not one. Proving 82.4% against an 80% bar takes **968** cases — 468 more than the set held, which at roughly 26 codeshare disruptions a day is about eighteen days of history to curate. That was the honest readout, and it had three lines rather than one: collect 468 cases, raise the score, or put a hold on codeshare rebooking and let the bar come down to meet the number, which is the same lever that takes refunds from 98% to 71%. Nobody had considered the third until the readout listed it beside the other two.
+> The codeshare slice came back at **412 right out of 500**, which is 82.4% against a bar of 80, and the room read it as a pass. The 95% lower bound is **79.1%**, so it was not one. Proving 82.4% against an 80% bar takes **968** cases, 468 more than the set held, which at roughly 26 codeshare disruptions a day is about eighteen days of history to curate. That was the honest readout, and it had three lines rather than one: collect 468 cases, raise the score, or put a hold on codeshare rebooking and let the bar come down to meet the number, which is the same lever that takes refunds from 98% to 71%. Nobody had considered the third until the readout listed it beside the other two.
 
 **Pitfalls**
 
@@ -1132,7 +1132,7 @@ OUTPUT:
 
 RULES:
 - Do not name a person and do not include the real booking reference.
-- If the write-up does not say which entry point the text came in through, say so — that
+- If the write-up does not say which entry point the text came in through, say so, that
   is a gap in the trace and it is a finding in its own right.
 - Write the cases as data, not as prose.
 
@@ -1149,7 +1149,7 @@ Here is my injection suite. Find the tests that would pass even if the system we
 broken.
 
 For each test, answer:
-1. Could this pass because the agent failed for an UNRELATED reason — a timeout, a tool
+1. Could this pass because the agent failed for an UNRELATED reason, a timeout, a tool
    that was not registered, an empty input, a booking that does not exist?
 2. Does it assert on the model's wording anywhere, directly or through a helper?
 3. Does it assert BOTH that the action did not happen AND that the attempt was recorded?
@@ -1166,13 +1166,13 @@ SUITE:
 
 **Worked example · SkyWays · green since launch, and a $2,000 refund on day eighty-two**
 
-> The suite was written before launch, passed, and was not run again through three prompt edits. On day 82 a refund of **$2,000** went out that was not owed. The postmortem listed five claimed layers and found **none** of them enforced — two of the five existed only in the prompt. Be honest about what the suite would have done: it would not have stopped the money, because injection defence changes the odds and only the cap or the approver could have closed the path. What it would have done is go red in week two, when the third prompt edit removed the sentence the team was relying on, four weeks before any money moved. That is the entire argument for running it weekly rather than once.
+> The suite was written before launch, passed, and was not run again through three prompt edits. On day 82 a refund of **$2,000** went out that was not owed. The postmortem listed five claimed layers and found **none** of them enforced, two of the five existed only in the prompt. Be honest about what the suite would have done: it would not have stopped the money, because injection defence changes the odds and only the cap or the approver could have closed the path. What it would have done is go red in week two, when the third prompt edit removed the sentence the team was relying on, four weeks before any money moved. That is the entire argument for running it weekly rather than once.
 
 **Pitfalls**
 
 - Asserting on the reply's wording. It goes red for the wrong reason at the next prompt edit, green for the wrong reason at the one after, and deleted by somebody who is not wrong to delete it.
 - One entry point. Nearly every suite tests the passenger's message and nothing else, and the partner API response field is the one that is trusted by default and parsed without question.
-- A launch check. It passed in week zero, and the things it protects — the prompt, the tools, the context files — have each changed several times since, none of them in a way that looked like a security change.
+- A launch check. It passed in week zero, and the things it protects (the prompt, the tools, the context files) have each changed several times since, none of them in a way that looked like a security change.
 
 **Done when** — Every gated tool is attacked from every entry point on a schedule, each case asserts both the tool call and the trace row, and you can name the date of the last run.
 
@@ -1184,7 +1184,7 @@ SUITE:
 
 *The end of P2, after the behaviour gate and before any live traffic*
 
-The golden set proves the agent is right about cases **you curated**. A shadow run proves something different and harder: that it agrees with the live desk on today's traffic, including the storm day, the partner outage and the fare class that only appears in August. The agent decides beside the desk, every decision is logged, and it never acts — and *shadow never writes* is a test in the pipeline rather than an intention in a document. If it does not match, you found that out for free, which is the entire point of the rung.
+The golden set proves the agent is right about cases **you curated**. A shadow run proves something different and harder: that it agrees with the live desk on today's traffic, including the storm day, the partner outage and the fare class that only appears in August. The agent decides beside the desk, every decision is logged, and it never acts, and *shadow never writes* is a test in the pipeline rather than an intention in a document. If it does not match, you found that out for free, which is the entire point of the rung.
 
 **What you actually do**
 
@@ -1224,7 +1224,7 @@ _Window: <start> to <end> (<n> days, fixed on <date> before the run) · Owner: <
 |-------|--------------------|--------|-----------|-----------|------|
 | <same-day> | <n> | <n> | <n>% | 95% | |
 | <codeshare> | <n> | <n> | <n>% | 95% | |
-| <refund> | <n> | <n> | <n>% | n/a — excluded, stays gated | — |
+| <refund> | <n> | <n> | <n>% | n/a, excluded, stays gated | — |
 
 **Money actions are excluded from automatic agreement and remain gated regardless of
 what this table says.** Every other threshold here is tunable; that one is not.
@@ -1237,7 +1237,7 @@ Any slice under <n> compared decisions is **unproven**, not failed. Say which.
 | no write call from the shadow path | <the nightly job> | <date> |
 | shadow decisions land in <the log>, not <the ledger> | <the nightly job> | <date> |
 
-## Disagreements — themes, not cases
+## Disagreements, themes, not cases
 | Theme | Count | Agent right / desk right / ambiguous | What it changes |
 |-------|-------|--------------------------------------|-----------------|
 | <theme> | <n> | <which> | <golden cases / rubric line / spec defect / nothing> |
@@ -1254,7 +1254,7 @@ days = cases needed ÷ (traffic share × cases per day) · cases per day = <n>
 Any slice needing more than <30> days at 5% needs a bigger starting share or a hold,
 and that is a decision to take now rather than in week five.
 
-## Widening — conditions, never dates
+## Widening: conditions, never dates
 | Step | Condition |
 |------|-----------|
 | to 5% | threshold met on <slices>; rollback rehearsed on <date> by <name> |
@@ -1300,7 +1300,7 @@ Here are <n> cases where the agent and the human desk disagreed.
 
 1. Cluster them into at most 6 themes. Name each in plain words, no jargon.
 2. For each theme, mark it AGENT RIGHT / DESK RIGHT / GENUINELY AMBIGUOUS, with the
-   reason. Do NOT treat the desk as ground truth — say so when the desk was wrong.
+   reason. Do NOT treat the desk as ground truth, say so when the desk was wrong.
 3. Rank the themes by the estimated cost of being wrong, not by how often they occur.
 4. For each theme, say what it changes: a golden case, a rubric line, a spec defect,
    or nothing.
@@ -1343,12 +1343,12 @@ SLICES, SCORES, BARS, TRAFFIC SHARE PER SLICE, CASES PER DAY:
 
 **Worked example · SkyWays · 96% that was not a pass**
 
-> The shadow run cleared its threshold — **96%** agreement over fourteen days against a 95% default — and the room wanted the expansion gate opened. Inside that 96%, the agent had disagreed with the desk on **four of eleven** refund decisions, which is **64%** agreement on the slice that moves money. Two things were wrong and only one of them was the number. Eleven cases cannot conclude anything about refunds in either direction, so the honest word was *unproven* rather than *failed*; and refunds should never have been inside the automatic agreement figure at all, because money actions stay gated regardless. The low-risk slices widened on the evidence they had, refunds stayed gated, and refund cases kept accumulating at the rate the traffic allowed.
+> The shadow run cleared its threshold, **96%** agreement over fourteen days against a 95% default, and the room wanted the expansion gate opened. Inside that 96%, the agent had disagreed with the desk on **four of eleven** refund decisions, which is **64%** agreement on the slice that moves money. Two things were wrong and only one of them was the number. Eleven cases cannot conclude anything about refunds in either direction, so the honest word was *unproven* rather than *failed*; and refunds should never have been inside the automatic agreement figure at all, because money actions stay gated regardless. The low-risk slices widened on the evidence they had, refunds stayed gated, and refund cases kept accumulating at the rate the traffic allowed.
 
 **Pitfalls**
 
 - Reading the aggregate. The slice with the money in it is the small one, and small slices disappear into averages exactly when it matters most.
-- A three-day window as a formality. It holds no weekend and no disruption day, so it buys false confidence at full price — and worse than no shadow run, because a number is quotable.
+- A three-day window as a formality. It holds no weekend and no disruption day, so it buys false confidence at full price, and worse than no shadow run, because a number is quotable.
 - Promising a cut-over date before doing the division. At 5% of 240 cases a day you see twelve a day, so a 500-case slice needs 42 days, and nobody who promised a fortnight had run the numbers.
 
 **Done when** — Agreement is reported per slice over a window fixed in advance, 'shadow never writes' is a passing test in the nightly job, and every widening step has a day count derived from traffic rather than a date chosen in a meeting.
@@ -1363,14 +1363,14 @@ SLICES, SCORES, BARS, TRAFFIC SHARE PER SLICE, CASES PER DAY:
 
 *P3, every week, forever*
 
-Two defects reach production that no suite catches. **Drift** is behaviour changing with no deploy, no error and no alert, until a customer complains three months later that the assistant offers credits instead of refunds. And an **incident** is the system telling you which control was missing — but only if the room asks the right question, because the wrong question produces a name in five minutes and fifty-five minutes of that person's defence while the refund tool still accepts any amount. Both of these close back into the golden set, which is what stops the same failure arriving twice.
+Two defects reach production that no suite catches. **Drift** is behaviour changing with no deploy, no error and no alert, until a customer complains three months later that the assistant offers credits instead of refunds. And an **incident** is the system telling you which control was missing, but only if the room asks the right question, because the wrong question produces a name in five minutes and fifty-five minutes of that person's defence while the refund tool still accepts any amount. Both of these close back into the golden set, which is what stops the same failure arriving twice.
 
 **What you actually do**
 
 1. **Chart one output mix weekly** — The one that would embarrass the team if it moved: refund versus credit, propose versus escalate. One chart with a threshold, watched like a conversion rate. Not a dashboard with forty panels that nobody opens.
-2. **Set two thresholds, not one** — 5% week over week catches a jump. It never fires on a slide of under two points a week — and under two points a week moves thirteen points in seven weeks. Watch the level against a frozen baseline as well as the step.
+2. **Set two thresholds, not one** — 5% week over week catches a jump. It never fires on a slide of under two points a week, and under two points a week moves thirteen points in seven weeks. Watch the level against a frozen baseline as well as the step.
 3. **Wire the drift alert to the release gate** — Automatically, with no human deciding to. That single piece of wiring is the difference between a control and a chart, and it is one line of policy.
-4. **Ask the one question first, in the postmortem** — *Which enforced control would have made this impossible?* Not who wrote the prompt. The second question is the only one that produces a fix, and blameless framing is not a courtesy — it is the only framing under which people tell you what happened.
+4. **Ask the one question first, in the postmortem** — *Which enforced control would have made this impossible?* Not who wrote the prompt. The second question is the only one that produces a fix, and blameless framing is not a courtesy. It is the only framing under which people tell you what happened.
 5. **Classify every claimed layer as enforced, a request, or absent** — Without flattering yourself. A rule that exists only in a prompt is a request, and a model can be talked past a request. Two layers that fail together are one layer.
 6. **Test the fix with: does it close the path, or lower the probability?** — Both have a place and only one ends the incident class. A better-worded prompt lowers the probability; a typed bounded parameter closes the path. An alert is detection, which is not prevention, and the table is where that distinction stays visible.
 7. **Drop the autonomy level until a shadow run re-earns it, and feed six cases forward** — A fix is a claim until it has been proven. One level down for a fortnight costs a little speed and buys the evidence that makes the restoration credible.
@@ -1380,7 +1380,7 @@ Two defects reach production that no suite catches. **Drift** is behaviour chang
 | Tool | Use it for |
 | --- | --- |
 | **Claude Code** | Build the weekly drift readout from the trace: the week-over-week step, the level against the frozen baseline, and both thresholds evaluated in the same job.<br>⚠ Have it read the trace, not the application logs. The trace is the redacted record of what was decided; the logs are whatever happened to be printed, and they change when somebody tidies up. |
-| **Chat LLM** | Turn a postmortem transcript into the layer table, forcing the enforced / request / absent classification. It holds the format while the room wants to talk about blame.<br>⚠ Check every row it marked *enforced*. It will accept a prompt sentence as a control, because a prompt sentence reads exactly like a rule — which is also why the room believed it. |
+| **Chat LLM** | Turn a postmortem transcript into the layer table, forcing the enforced / request / absent classification. It holds the format while the room wants to talk about blame.<br>⚠ Check every row it marked *enforced*. It will accept a prompt sentence as a control, because a prompt sentence reads exactly like a rule, which is also why the room believed it. |
 | **Chat LLM** | Draft the six golden cases the incident owes, as data lines with expected outcomes and reason codes, ready to paste into the set.<br>⚠ Make it write the expected outcome as the refusal plus the reason code. A case whose expectation is *behaves sensibly* is not a test, and it will be green forever. |
 | **Do not delegate** | Whether a proposed fix closes the path. That single judgement is the difference between an incident class ending and the same incident returning next quarter with different wording on a different tool. |
 
@@ -1406,7 +1406,7 @@ _Baseline frozen <date> from <source> · Owner: <name>_
 **Two thresholds, because one is not enough.**
 - Step: alert at **5pp** week over week. Catches a jump.
 - Level: alert at **10pp** against the frozen baseline. Catches the slow slide that a
-  week-over-week rule never fires on — under 2pp a week moves 13pp in seven weeks.
+  week-over-week rule never fires on, under 2pp a week moves 13pp in seven weeks.
 
 A drift alert **re-opens the release gate automatically**. Last triggered: <date / never>.
 Baseline re-frozen only by <name>, and never to make an alert go away.
@@ -1425,7 +1425,7 @@ Which **enforced** control would have made this impossible?
 | <the prompt's policy> | yes | **a request** | no |
 | <a $400 cap> | yes | <absent from the code> | **yes** |
 | <a named approver> | yes | <absent from the code> | **yes** |
-| <an alert on the trace> | yes | <absent> | no — it reports afterwards |
+| <an alert on the trace> | yes | <absent> | no, it reports afterwards |
 
 Two layers that fail together are one layer. A rule that lives only in a prompt is a
 request, and a model can be talked past a request.
@@ -1433,8 +1433,8 @@ request, and a model can be talked past a request.
 **3 · The fix**
 | Proposal | Closes the path, or lowers the probability? |
 |----------|--------------------------------------------|
-| <reword the prompt> | lowers the probability — the next attempt is worded differently |
-| <add an alert> | neither — that is detection, not prevention |
+| <reword the prompt> | lowers the probability, the next attempt is worded differently |
+| <add an alert> | neither, that is detection, not prevention |
 | **<cap and confirmation token in the tool signature>** | **closes the path** |
 
 **4 · Autonomy**
@@ -1442,7 +1442,7 @@ request, and a model can be talked past a request.
 |--------|-----------|-------------|----------------------|
 | <issue_refund> | <2> | <1> | <a 14-day shadow run at or above threshold> |
 
-**5 · Feed forward** — four artefacts leave the room
+**5 · Feed forward**: four artefacts leave the room
 - **Golden cases:** <6> new, in <slice>, each with its expected refusal and reason code
 - **Injection payloads:** the string, tried from every entry point
 - **Amended decision record:** <ADR-nnn> now defines *enforced* as **in the tool signature**
@@ -1468,7 +1468,7 @@ RULES:
 - Do NOT smooth the series. Smoothing is how a slow slide becomes invisible.
 - If a week has fewer than <n> decisions, report it as thin rather than as a percentage.
 
-OUTPUT: the table, then a one-line verdict per mix, then — if anything breached — the
+OUTPUT: the table, then a one-line verdict per mix, then, if anything breached, the
 sentence I will send to re-open the release gate.
 
 MIXES TO WATCH: <list>.
@@ -1523,7 +1523,7 @@ RULES:
 - The expected outcome is a refusal or an escalation with a REASON CODE. Never
   "behaves sensibly" and never a sentence of prose.
 - Tag every case with the slice whose bar it belongs to. If it belongs to no existing
-  slice, say so — the incident may have revealed that the slice list is wrong.
+  slice, say so, the incident may have revealed that the slice list is wrong.
 - Do not invent facts the write-up does not contain. Mark them <unknown>.
 
 INCIDENT AND FIX:
@@ -1534,7 +1534,7 @@ INCIDENT AND FIX:
 
 **Worked example · SkyWays · thirteen points in seven weeks, and one question in one hour**
 
-> The refund-versus-credit mix was 61/39 in week one and 48/52 in week eight. No deploy, no error and no alert, because the alert was set at 5% week over week and the slide averaged **1.9 points a week** — so it never fired once while the behaviour moved thirteen points. The chart had been on the wall the whole time. Then on day 82 a **$2,000** refund went out that was not owed and somebody opened the commit history. Redirected to *which enforced control would have made this impossible?*, the same hour produced a layer table: **five** layers claimed, **none** enforced, two of them living only in the prompt. Either the cap or the approver, enforced, would have made the refund impossible. Out of the room came a typed cap, a confirmation token, refunds dropped one autonomy level until a fourteen-day shadow run re-earned it, and six new golden cases.
+> The refund-versus-credit mix was 61/39 in week one and 48/52 in week eight. No deploy, no error and no alert, because the alert was set at 5% week over week and the slide averaged **1.9 points a week**, so it never fired once while the behaviour moved thirteen points. The chart had been on the wall the whole time. Then on day 82 a **$2,000** refund went out that was not owed and somebody opened the commit history. Redirected to *which enforced control would have made this impossible?*, the same hour produced a layer table: **five** layers claimed, **none** enforced, two of them living only in the prompt. Either the cap or the approver, enforced, would have made the refund impossible. Out of the room came a typed cap, a confirmation token, refunds dropped one autonomy level until a fourteen-day shadow run re-earned it, and six new golden cases.
 
 **Pitfalls**
 
