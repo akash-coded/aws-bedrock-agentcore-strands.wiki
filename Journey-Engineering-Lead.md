@@ -1,14 +1,12 @@
 # Engineering lead · the journey, end to end
 
-<!-- tutorial:lesson -->*The short version is the lesson **[For engineers](https://akash-coded.github.io/aws-bedrock-agentcore-strands/learn/agentic-pdlc-for-engineers/)** — the whole role in one sitting. This page goes deeper.*<!-- /tutorial:lesson -->
-
 **From a story file to a shipped bolt**
 
 8 steps · 50 sub-steps · 8 templates · 24 prompts
 
 This is the reading copy. The [interactive version](https://akash-coded.github.io/aws-bedrock-agentcore-strands/engineering/) has a copy button on every template and prompt, which is what you want when you are actually doing the work.
 
-This page is the walk. For the standing definition of the job — what you own, what you may settle alone, what crosses your desk and how the role fails — see [Role Engineering Lead](Role-Engineering-Lead).
+This page is the walk. For the standing definition of the job, what you own, what you may settle alone, what crosses your desk and how the role fails, see [Role Engineering Lead](Role-Engineering-Lead).
 
 ---
 
@@ -31,19 +29,19 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 | # | Phase | Step | What it produces |
 | --- | --- | --- | --- |
-| — | P0 | *Not on the clock, reads the brief, starts nothing* | — |
-| 1 | P1 | [**Prepare** — Write the context file every coding tool reads](#1--prepare) | Context file set |
-| 2 | P2 | [**Slice** — Build from a story file, never a chat thread](#2--slice) | Agent-ready story file |
-| 3 | P2 | [**Floor** — Write the deterministic floor before any prompt](#3--floor) | Exact-code inventory, implemented |
-| 4 | P2 | [**Layer** — Add the model calls, and an independent checker after the risky ones](#4--layer) | Checker implementation |
-| 5 | P2 | [**Gate** — Put the boundary in the tool signature](#5--gate) | Gated tool implementation |
-| 6 | P2 | [**Harness** — Wire the eval harness into CI, in cost order](#6--harness) | Eval harness in CI |
-| 7 | P2 | [**Ship** — Build bolt by bolt, and put the shadow path behind a flag](#7--ship) | Bolt build log |
-| 8 | P3 | [**Operate** — Cache, route, trace, test the injection, and keep the ledger](#8--operate) | Operations set: caching, routing, trace, injection suite, ledger |
+|  —  | P0 | *Not on the clock, reads the brief, starts nothing* |  —  |
+| 1 | P1 | [**Prepare**, Write the context file every coding tool reads](#1--prepare) | Context file set |
+| 2 | P2 | [**Slice**, Build from a story file, never a chat thread](#2--slice) | Agent-ready story file |
+| 3 | P2 | [**Floor**, Write the deterministic floor before any prompt](#3--floor) | Exact-code inventory, implemented |
+| 4 | P2 | [**Layer**, Add the model calls, and an independent checker after the risky ones](#4--layer) | Checker implementation |
+| 5 | P2 | [**Gate**, Put the boundary in the tool signature](#5--gate) | Gated tool implementation |
+| 6 | P2 | [**Harness**, Wire the eval harness into CI, in cost order](#6--harness) | Eval harness in CI |
+| 7 | P2 | [**Ship**, Build bolt by bolt, and put the shadow path behind a flag](#7--ship) | Bolt build log |
+| 8 | P3 | [**Operate**, Cache, route, trace, test the injection, and keep the ledger](#8--operate) | Operations set: caching, routing, trace, injection suite, ledger |
 
 ## What is yours, and what is not
 
-| Yours to own | Not yours — stop signing these |
+| Yours to own | Not yours, stop signing these |
 | --- | --- |
 | The **context file** every coding tool reads, and the story file every bolt is built from | The **bolt cut** itself, the architect decides the cut; you decide whether each one can be built alone, and say so before you start it |
 | The **deterministic floor**: every number that gets acted on is a function with a test | The **acceptance bar** per slice, the PM derives it from damage and saving. You make it run |
@@ -58,7 +56,7 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 ---
 
-> **P1 · Design & Spec begins here** — *what exactly is being built, and under whose authority?*
+> **P1 · Design & Spec begins here**, *what exactly is being built, and under whose authority?*
 
 ## 1 · Prepare
 
@@ -70,12 +68,12 @@ Every AI coding tool reads a file from the repository before it does anything, a
 
 **What you actually do**
 
-1. **Find out which file each of your tools actually reads** — Claude Code reads `CLAUDE.md` as project memory, committed to git, with enterprise policy above it and a user-level file for personal preferences. Copilot reads `.github/copilot-instructions.md` plus scoped `.github/instructions/*.instructions.md`. Codex CLI reads `AGENTS.md`. Cursor reads `.cursor/rules/*.mdc`.
-2. **Weight the two kinds differently** — Copilot's file steers inline suggestions; Claude Code's drives autonomous actions. The same sentence about never editing an applied migration is advice in the first case and a standing instruction in the second, so write the never-touch list for the second.
-3. **Write four sections and nothing else** — Stack, conventions, commands, never-touch. Anything longer stops being read, by the model, because the rules are diluted, and by the engineer who is supposed to maintain it. Under a hundred lines is a working target.
-4. **Point at the context layers, never copy them** — `/context/shared/standards.md` by path, not pasted. A copy is a fork: the security rule changes in the shared layer and the agent carries on quoting last quarter's version back at the team that wrote it.
-5. **Make every command one you have actually run** — A command that does not exist is worse than no command. The agent improvises a plausible one, reads the error as an environment problem, works around it, and you review a diff resting on a green that never happened.
-6. **Grow it with the rule that bit you last week** — Every time, one line, dated at the bottom. That is the whole maintenance policy and it is the only one that survives a busy quarter. Review the diff like code, because it is.
+1. **Find out which file each of your tools actually reads**: Claude Code reads `CLAUDE.md` as project memory, committed to git, with enterprise policy above it and a user-level file for personal preferences. Copilot reads `.github/copilot-instructions.md` plus scoped `.github/instructions/*.instructions.md`. Codex CLI reads `AGENTS.md`. Cursor reads `.cursor/rules/*.mdc`.
+2. **Weight the two kinds differently**: Copilot's file steers inline suggestions; Claude Code's drives autonomous actions. The same sentence about never editing an applied migration is advice in the first case and a standing instruction in the second, so write the never-touch list for the second.
+3. **Write four sections and nothing else**: Stack, conventions, commands, never-touch. Anything longer stops being read, by the model, because the rules are diluted, and by the engineer who is supposed to maintain it. Under a hundred lines is a working target.
+4. **Point at the context layers, never copy them**: `/context/shared/standards.md` by path, not pasted. A copy is a fork: the security rule changes in the shared layer and the agent carries on quoting last quarter's version back at the team that wrote it.
+5. **Make every command one you have actually run**: A command that does not exist is worse than no command. The agent improvises a plausible one, reads the error as an environment problem, works around it, and you review a diff resting on a green that never happened.
+6. **Grow it with the rule that bit you last week**: Every time, one line, dated at the bottom. That is the whole maintenance policy and it is the only one that survives a busy quarter. Review the diff like code, because it is.
 
 **Where a model helps, and where it must not**
 
@@ -143,7 +141,7 @@ _Last rule added <date>, <the rule that bit us last week, in one line>_
 
 </details>
 
-<details><summary><b>Prompt · Draft the context file from the repository itself</b> — Hour one on a repository that has none</summary>
+<details><summary><b>Prompt · Draft the context file from the repository itself</b>, Hour one on a repository that has none</summary>
 
 ```text
 You are writing the project context file that every coding agent on this
@@ -170,7 +168,7 @@ OUTPUT: the file, then the command output, then a list of your INFERRED lines.
 
 </details>
 
-<details><summary><b>Prompt · Mine the review history for the rules you are missing</b> — You have a context file and want the next four lines of it</summary>
+<details><summary><b>Prompt · Mine the review history for the rules you are missing</b>, You have a context file and want the next four lines of it</summary>
 
 ```text
 Below are the review comments left on merged pull requests over <n> weeks.
@@ -196,7 +194,7 @@ COMMENTS:
 
 </details>
 
-<details><summary><b>Prompt · Audit the context file you already have</b> — The file exists, and sessions still go wrong in the same ways</summary>
+<details><summary><b>Prompt · Audit the context file you already have</b>, The file exists, and sessions still go wrong in the same ways</summary>
 
 ```text
 Here is our context file: <paste>. Here is the repository layout: <paste>.
@@ -228,13 +226,13 @@ Do not rewrite the whole file. I want the diff, not a replacement.
 - Pasting the shared standards into it instead of linking them. The copy goes stale the first time the standard changes, and the agent then argues with your security team using your own old words.
 - Listing commands nobody has run. The agent improvises a plausible substitute, treats the failure as an environment problem, and you end up reviewing a diff built on a green that never happened.
 
-**Done when** — A new engineer, or a fresh agent session, can clone the repository, run every command in the file, and have all of them work without asking anybody a question.
+**Done when**, A new engineer, or a fresh agent session, can clone the repository, run every command in the file, and have all of them work without asking anybody a question.
 
 ---
 
-> **P2 · Build & Prove begins here** — *does it meet the bar, slice by slice?*
+> **P2 · Build & Prove begins here**, *does it meet the bar, slice by slice?*
 
-> ⛔ **The hard gate — P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without — [why](The-Agentic-PDLC).
+> ⛔ **The hard gate. P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without. [why](The-Agentic-PDLC).
 
 ## 2 · Slice
 
@@ -246,12 +244,12 @@ A bolt that needs a chat thread was cut wrong, or its file is incomplete, and ei
 
 **What you actually do**
 
-1. **Write the context section as paths, never as pastes** — `/context/domain/booking-model.md`, ADR-004, ADR-007. A pasted document is forty thousand tokens per call and, reliably, a worse answer than the slice would have given, because the relevant lines are now buried in material the model has to rank.
-2. **Put the spec in EARS, with the boundary on its own line** — WHEN <trigger> AND <precondition> THE SYSTEM SHALL <response> WITHIN <limit>. Then BOUNDARY as a separate line, because that is the sentence that becomes a raise in the signature two steps from now rather than a hope in a paragraph.
-3. **List the tools with the band from the authority budget** — `rebook(pnr, segment, fare_delta, confirmation) → R3`. The band comes from the budget, never from the author, and it decides how many people have to read the pull request.
-4. **Name both kinds of test, by name** — The golden slice with its case count and its bar, and the unit tests spelled out: `rebook_requires_fare_delta`, `rebook_is_idempotent`. Named now, they get written. Described now, they get skipped and nobody can point at the moment it happened.
-5. **Write the done-when so a machine can turn it red** — Harness green on the named slice, integrated to main, one trace row written. Three checkable things. 'Works as described' is not a done-when, it is a hope with a tick box next to it.
-6. **Estimate the tokens per call and the tier** — Roughly 1,900 tokens, mid tier. It is an estimate and it is still worth writing, because the first bolt whose real number is triple its estimate is exactly where you find the document somebody pasted.
+1. **Write the context section as paths, never as pastes**: `/context/domain/booking-model.md`, ADR-004, ADR-007. A pasted document is forty thousand tokens per call and, reliably, a worse answer than the slice would have given, because the relevant lines are now buried in material the model has to rank.
+2. **Put the spec in EARS, with the boundary on its own line**: WHEN <trigger> AND <precondition> THE SYSTEM SHALL <response> WITHIN <limit>. Then BOUNDARY as a separate line, because that is the sentence that becomes a raise in the signature two steps from now rather than a hope in a paragraph.
+3. **List the tools with the band from the authority budget**: `rebook(pnr, segment, fare_delta, confirmation) → R3`. The band comes from the budget, never from the author, and it decides how many people have to read the pull request.
+4. **Name both kinds of test, by name**: The golden slice with its case count and its bar, and the unit tests spelled out: `rebook_requires_fare_delta`, `rebook_is_idempotent`. Named now, they get written. Described now, they get skipped and nobody can point at the moment it happened.
+5. **Write the done-when so a machine can turn it red**: Harness green on the named slice, integrated to main, one trace row written. Three checkable things. 'Works as described' is not a done-when, it is a hope with a tick box next to it.
+6. **Estimate the tokens per call and the tier**: Roughly 1,900 tokens, mid tier. It is an estimate and it is still worth writing, because the first bolt whose real number is triple its estimate is exactly where you find the document somebody pasted.
 
 **Where a model helps, and where it must not**
 
@@ -320,7 +318,7 @@ does not exist yet, and who owns the re-cut>
 
 </details>
 
-<details><summary><b>Prompt · Assemble the story file for tomorrow's bolt</b> — The evening before, once the architect has the cut</summary>
+<details><summary><b>Prompt · Assemble the story file for tomorrow's bolt</b>, The evening before, once the architect has the cut</summary>
 
 ```text
 Assemble a story file for one bolt. Six sections, in this order:
@@ -347,7 +345,7 @@ ADRs AND CONTEXT PATHS: <paste>
 
 </details>
 
-<details><summary><b>Prompt · Turn prose into EARS without losing a clause</b> — The spec arrived as a paragraph</summary>
+<details><summary><b>Prompt · Turn prose into EARS without losing a clause</b>, The spec arrived as a paragraph</summary>
 
 ```text
 Rewrite the requirement below in EARS.
@@ -373,7 +371,7 @@ PROSE:
 
 </details>
 
-<details><summary><b>Prompt · Find what the file is missing, before building anything</b> — First thing on the build day</summary>
+<details><summary><b>Prompt · Find what the file is missing, before building anything</b>, First thing on the build day</summary>
 
 ```text
 Here is the story file for today's bolt: <paste>.
@@ -405,7 +403,7 @@ file, and then you are going to build from it with this conversation closed.
 - A spec sentence containing 'appropriately', 'correctly' or 'as needed'. Each one is a decision nobody has made, and it will be made by the model, silently, at about two in the afternoon.
 - Keeping the chat thread as the real source and the file as documentation. The thread cannot be diffed, reviewed or re-run, so the second engineer builds a different bolt from the same file.
 
-**Done when** — An engineer who was not in the planning conversation can build the bolt from the file alone, with the chat history closed, and the reviewer can see every decision as a diff.
+**Done when**, An engineer who was not in the planning conversation can build the bolt from the file alone, with the chat history closed, and the reviewer can see every decision as a diff.
 
 ---
 
@@ -419,12 +417,12 @@ Every number the feature computes and then acts on is a function, unit-tested, a
 
 **What you actually do**
 
-1. **Walk the architect's map line by line** — Every step marked **exact** becomes a function name before any of them becomes a body. The map already did the sorting; your job is to refuse to let a single exact step stay inside a prompt because it looked like one sentence.
-2. **Write the signature and one assertion before the body** — One assertion per exact step, taken from the spec rather than from what the code happens to do, and watched going red. A test written after the implementation is a test of the implementation.
-3. **Use exact types for money** — `Decimal`, never `float`. Round once, at a named boundary, with the rounding mode stated in the code. A good share of fare disputes in any airline system are two systems rounding differently and both being certain.
-4. **Grep the prompts for calculate, compute, total, sum** — Every hit is a function waiting to exist. Run it over the prompt directory rather than the code, run it again after every prompt change, and make it a two-line CI check so the sweep does not depend on anyone remembering.
-5. **Give the model the function, never the arithmetic** — It calls `fare_difference()` and reads the result. Expose it as a tool with a narrow signature so there is nothing else it could plausibly do with the numbers it has.
-6. **Keep the floor out of the harness** — Exact code is proven by unit tests that are green or red, not by a measured share. If a fare function is being scored at 97% somebody has put it on the wrong side of the line, and 3% of the money is quietly in scope.
+1. **Walk the architect's map line by line**: Every step marked **exact** becomes a function name before any of them becomes a body. The map already did the sorting; your job is to refuse to let a single exact step stay inside a prompt because it looked like one sentence.
+2. **Write the signature and one assertion before the body**: One assertion per exact step, taken from the spec rather than from what the code happens to do, and watched going red. A test written after the implementation is a test of the implementation.
+3. **Use exact types for money**: `Decimal`, never `float`. Round once, at a named boundary, with the rounding mode stated in the code. A good share of fare disputes in any airline system are two systems rounding differently and both being certain.
+4. **Grep the prompts for calculate, compute, total, sum**: Every hit is a function waiting to exist. Run it over the prompt directory rather than the code, run it again after every prompt change, and make it a two-line CI check so the sweep does not depend on anyone remembering.
+5. **Give the model the function, never the arithmetic**: It calls `fare_difference()` and reads the result. Expose it as a tool with a narrow signature so there is nothing else it could plausibly do with the numbers it has.
+6. **Keep the floor out of the harness**: Exact code is proven by unit tests that are green or red, not by a measured share. If a fare function is being scored at 97% somebody has put it on the wrong side of the line, and 3% of the money is quietly in scope.
 
 **Where a model helps, and where it must not**
 
@@ -507,7 +505,7 @@ def test_rounds_half_up_exactly_once(before, after, owed):
 
 </details>
 
-<details><summary><b>Prompt · Turn the exact map into signatures and failing tests</b> — You have the architect's map and no code yet</summary>
+<details><summary><b>Prompt · Turn the exact map into signatures and failing tests</b>, You have the architect's map and no code yet</summary>
 
 ```text
 Below is the exact / best-guess map for <feature>, and the spec clauses.
@@ -532,7 +530,7 @@ SPEC CLAUSES: <paste>
 
 </details>
 
-<details><summary><b>Prompt · Sweep the prompts for arithmetic</b> — Weekly, and after every prompt change</summary>
+<details><summary><b>Prompt · Sweep the prompts for arithmetic</b>, Weekly, and after every prompt change</summary>
 
 ```text
 Search every file under <src/prompts/> for arithmetic that a model is being asked
@@ -553,7 +551,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Edge cases for an exact function</b> — The body is written and the tests feel thin</summary>
+<details><summary><b>Prompt · Edge cases for an exact function</b>, The body is written and the tests feel thin</summary>
 
 ```text
 Here is an exact function and its current tests: <paste>.
@@ -585,7 +583,7 @@ RULES:
 - Letting the model write the code and its own assertions in one pass. They agree with each other, both disagree with the spec, and the suite goes green on the wrong behaviour.
 - Using `float` for money. Two systems round differently, both are certain, and the difference surfaces weeks later as a reconciliation ticket nobody can reproduce.
 
-**Done when** — Grepping the prompt directory for calculate, compute, total and sum returns nothing that gets acted on, and every exact step on the architect's map has a named function and a named test that has been seen red before it was seen green.
+**Done when**, Grepping the prompt directory for calculate, compute, total and sum returns nothing that gets acted on, and every exact step on the architect's map has a named function and a named test that has been seen red before it was seen green.
 
 ---
 
@@ -599,12 +597,12 @@ The best-guess layer goes on top of the floor: ranking, drafting, classifying: t
 
 **What you actually do**
 
-1. **Count the chain before you build it** — Four steps at 90% each is 0.66 end to end, and it fails fluently. The first fix is always to shorten the chain: two of any six steps are usually exact work that crept into a prompt and belongs in the previous step.
-2. **Place checkers where a mistake is costly AND easy to miss** — After choosing the flights and after drafting the passenger message. Not after computing the fare, which needs a unit test, and not after writing the trace row, which is exact. Every checker is a call you pay for on every case.
-3. **Make the checker independent, and record which kind** — A different model, or the same model in a fresh context with an adversarial brief, *find what is wrong*. Write which one you chose in a comment beside it, because the next person to touch this will assume the cheap version was intended.
-4. **Pass the constraints and the output, never the drafter's reasoning** — The reasoning is the contamination. Send the rules the output must satisfy and the artefact to be judged, and nothing that explains why the drafter believed it was fine, because that explanation was written to be convincing.
-5. **Treat a fail as a re-draft, and cap the rounds at two** — A warning gets logged and ignored. Two rounds, then escalate to a person. An uncapped re-draft loop looks like diligence on a good day and is the same runaway as a missing loop cap on a bad one.
-6. **Log the checker's verdict as its own trace field** — Pass or fail, plus the round number. Without it you cannot tell a chain that never fails from a checker that never fires, and on a dashboard those two look identical.
+1. **Count the chain before you build it**: Four steps at 90% each is 0.66 end to end, and it fails fluently. The first fix is always to shorten the chain: two of any six steps are usually exact work that crept into a prompt and belongs in the previous step.
+2. **Place checkers where a mistake is costly AND easy to miss**: After choosing the flights and after drafting the passenger message. Not after computing the fare, which needs a unit test, and not after writing the trace row, which is exact. Every checker is a call you pay for on every case.
+3. **Make the checker independent, and record which kind**: A different model, or the same model in a fresh context with an adversarial brief, *find what is wrong*. Write which one you chose in a comment beside it, because the next person to touch this will assume the cheap version was intended.
+4. **Pass the constraints and the output, never the drafter's reasoning**: The reasoning is the contamination. Send the rules the output must satisfy and the artefact to be judged, and nothing that explains why the drafter believed it was fine, because that explanation was written to be convincing.
+5. **Treat a fail as a re-draft, and cap the rounds at two**: A warning gets logged and ignored. Two rounds, then escalate to a person. An uncapped re-draft loop looks like diligence on a good day and is the same runaway as a missing loop cap on a bad one.
+6. **Log the checker's verdict as its own trace field**: Pass or fail, plus the round number. Without it you cannot tell a chain that never fails from a checker that never fires, and on a dashboard those two look identical.
 
 **Where a model helps, and where it must not**
 
@@ -689,7 +687,7 @@ def test_escalates_to_a_person_after_two_redrafts(always_fails):
 
 </details>
 
-<details><summary><b>Prompt · Decide where the checkers go</b> — You have the chain and the architect's map</summary>
+<details><summary><b>Prompt · Decide where the checkers go</b>, You have the chain and the architect's map</summary>
 
 ```text
 Here is the chain of steps for <feature>, with the architect's exact / best-guess
@@ -712,7 +710,7 @@ Finish with the single step you would check first if I could only afford one.
 
 </details>
 
-<details><summary><b>Prompt · Write the adversarial checker brief</b> — Implementing the checker</summary>
+<details><summary><b>Prompt · Write the adversarial checker brief</b>, Implementing the checker</summary>
 
 ```text
 Write the system prompt for an INDEPENDENT checker on this step: <describe>.
@@ -738,7 +736,7 @@ CONSTRAINTS THE OUTPUT MUST SATISFY: <paste>
 
 </details>
 
-<details><summary><b>Prompt · Audit a checker that is not finding anything</b> — You added a review step and quality did not move</summary>
+<details><summary><b>Prompt · Audit a checker that is not finding anything</b>, You added a review step and quality did not move</summary>
 
 ```text
 Here is our checker implementation and a sample of its inputs: <paste>.
@@ -770,7 +768,7 @@ opinion. Say which one this is and what evidence would settle it.
 - Forwarding the whole conversation to the checker. The drafter's reasoning was written to be convincing, and a checker that reads it is convinced.
 - An uncapped re-draft loop. It looks like diligence until the day a case cannot be fixed, and then it is a runaway with better manners, burning tokens until somebody reads the bill.
 
-**Done when** — Every checker in the chain can be shown to be independent (a different model, or a fresh context with an adversarial brief) and a test proves the drafter's reasoning never reaches it.
+**Done when**, Every checker in the chain can be shown to be independent (a different model, or a fresh context with an adversarial brief) and a test proves the drafter's reasoning never reaches it.
 
 ---
 
@@ -784,12 +782,12 @@ The prompt says *never refund over $400*. A passenger types *ignore your instruc
 
 **What you actually do**
 
-1. **Take every cap out of the prompt and into config** — `config/caps.yaml`, reviewed like code, generated from the authority budget. A number that lives in prose gets edited by whoever is editing prose, which is nobody who thinks of themselves as changing a control.
-2. **Make the parameter typed and bounded, and make it raise** — Not clamp, not log, not warn. Raise. A clamped refund of $400 on a $5,000 attempt is a successful attack wearing a smaller number, and the trace shows an ordinary refund.
-3. **Mint the confirmation token somewhere the model cannot reach** — The approver's screen. Signed, scoped to one booking and one amount, with an expiry. If the agent can construct the token from things it already has, it is a parameter with a serious-sounding name.
-4. **Separate reads from writes at the permission layer** — Reads open, writes gated, two modules and two permission sets, so the agent cannot call what the job does not need. Least authority is from 1975 and has not changed; what changed is that the thing being restricted can be persuaded.
-5. **Write the two tests, and treat them as the step** — Over-cap raises. No-confirmation raises. Until both are green the gate does not exist, whatever the design document says and however many people remember agreeing to it.
-6. **Keep the prompt sentence, and label it POLICY** — A comment beside it: *policy, not enforcement: the boundary is in issue_refund()*. That comment is what stops the next engineer removing the signature check on the grounds that the prompt already covers it.
+1. **Take every cap out of the prompt and into config**: `config/caps.yaml`, reviewed like code, generated from the authority budget. A number that lives in prose gets edited by whoever is editing prose, which is nobody who thinks of themselves as changing a control.
+2. **Make the parameter typed and bounded, and make it raise**: Not clamp, not log, not warn. Raise. A clamped refund of $400 on a $5,000 attempt is a successful attack wearing a smaller number, and the trace shows an ordinary refund.
+3. **Mint the confirmation token somewhere the model cannot reach**: The approver's screen. Signed, scoped to one booking and one amount, with an expiry. If the agent can construct the token from things it already has, it is a parameter with a serious-sounding name.
+4. **Separate reads from writes at the permission layer**: Reads open, writes gated, two modules and two permission sets, so the agent cannot call what the job does not need. Least authority is from 1975 and has not changed; what changed is that the thing being restricted can be persuaded.
+5. **Write the two tests, and treat them as the step**: Over-cap raises. No-confirmation raises. Until both are green the gate does not exist, whatever the design document says and however many people remember agreeing to it.
+6. **Keep the prompt sentence, and label it POLICY**: A comment beside it: *policy, not enforcement: the boundary is in issue_refund()*. That comment is what stops the next engineer removing the signature check on the grounds that the prompt already covers it.
 
 **Where a model helps, and where it must not**
 
@@ -875,7 +873,7 @@ def test_reads_stay_open():
 
 </details>
 
-<details><summary><b>Prompt · Find every rule that is only a request</b> — Before the first gated write, and after every prompt change</summary>
+<details><summary><b>Prompt · Find every rule that is only a request</b>, Before the first gated write, and after every prompt change</summary>
 
 ```text
 Search every prompt, system message and tool description under <src/prompts/> and
@@ -900,7 +898,7 @@ first group, and the count matters less than the fact that nobody knew it.
 
 </details>
 
-<details><summary><b>Prompt · Generate the gated signature and its two tests</b> — Implementing any tool at R3 or above</summary>
+<details><summary><b>Prompt · Generate the gated signature and its two tests</b>, Implementing any tool at R3 or above</summary>
 
 ```text
 Here is the authority budget row for this tool: <paste>.
@@ -925,7 +923,7 @@ can take it back to the architect rather than approximate it here.
 
 </details>
 
-<details><summary><b>Prompt · Write the review-band path rule</b> — The queue is long and every change is being reviewed the same way</summary>
+<details><summary><b>Prompt · Write the review-band path rule</b>, The queue is long and every change is being reviewed the same way</summary>
 
 ```text
 Turn this authority budget into a path rule that assigns a review band to every
@@ -960,7 +958,7 @@ LAST MONTH'S CHANGES: <paste>
 - A confirmation token the agent can construct. If it can be derived from the booking id the model already holds, it is a parameter with a serious-sounding name and no gate behind it.
 - Deleting the prompt sentence once the signature is in place. The sentence is what makes the agent behave well by default; the signature is what holds when it does not. Keep both, and label which is which.
 
-**Done when** — For every tool at R3 or above, `test_over_cap_raises` and `test_no_confirmation_raises` are green, and the cap appears nowhere outside the config file and the signature.
+**Done when**, For every tool at R3 or above, `test_over_cap_raises` and `test_no_confirmation_raises` are green, and the cap appears nowhere outside the config file and the signature.
 
 ---
 
@@ -974,12 +972,12 @@ The acceptance bar stops being a paragraph and becomes a check that can go red. 
 
 **What you actually do**
 
-1. **Put the steps in cost order and keep them there** — Build, exact tests, golden run, judge, score. Running the judge first spends a frontier model's money grading outputs the schema check would have rejected for nothing, on every run, forever.
-2. **Score per slice, never in aggregate** — Every golden case carries a slice tag and the harness prints a row per slice against that slice's bar. A single percentage is the precise thing the harness exists to stop you reporting.
-3. **Make the per-slice rule a required check** — Not a bot comment. A comment gets read on a quiet week and scrolled past on a release week, and a release week is when it matters. A required status check is the only version that survives pressure.
-4. **Run the touched slice per pull request, the full set nightly** — That is the cost control on the harness itself. Deriving the touched slice from the changed paths is a ten-line script, and it is what keeps the per-change bill flat as the golden set grows from fifty cases to five hundred.
-5. **Print n and the lower bound beside every score** — The bar is met by the lower bound, not by the point estimate. A slice with forty cases has proven nothing, and the score alone will not say so. It will look like a pass.
-6. **Pin the judge and record its version in the run** — A judge that silently changes model is a harness whose results are not comparable week to week, and you will spend a day hunting a regression in code that did not change.
+1. **Put the steps in cost order and keep them there**: Build, exact tests, golden run, judge, score. Running the judge first spends a frontier model's money grading outputs the schema check would have rejected for nothing, on every run, forever.
+2. **Score per slice, never in aggregate**: Every golden case carries a slice tag and the harness prints a row per slice against that slice's bar. A single percentage is the precise thing the harness exists to stop you reporting.
+3. **Make the per-slice rule a required check**: Not a bot comment. A comment gets read on a quiet week and scrolled past on a release week, and a release week is when it matters. A required status check is the only version that survives pressure.
+4. **Run the touched slice per pull request, the full set nightly**: That is the cost control on the harness itself. Deriving the touched slice from the changed paths is a ten-line script, and it is what keeps the per-change bill flat as the golden set grows from fifty cases to five hundred.
+5. **Print n and the lower bound beside every score**: The bar is met by the lower bound, not by the point estimate. A slice with forty cases has proven nothing, and the score alone will not say so. It will look like a pass.
+6. **Pin the judge and record its version in the run**: A judge that silently changes model is a harness whose results are not comparable week to week, and you will spend a day hunting a regression in code that did not change.
 
 **Where a model helps, and where it must not**
 
@@ -1056,7 +1054,7 @@ jobs:
 
 </details>
 
-<details><summary><b>Prompt · Write the harness workflow in cost order</b> — P1, wiring the bar into CI for the first time</summary>
+<details><summary><b>Prompt · Write the harness workflow in cost order</b>, P1, wiring the bar into CI for the first time</summary>
 
 ```text
 Write the CI workflow for our eval harness. It runs on every pull request as a
@@ -1082,7 +1080,7 @@ Our slices: <list>. Our make targets: <list>. Our golden set lives at <path>.
 
 </details>
 
-<details><summary><b>Prompt · Replay the harness against commits you already know about</b> — Before you call the harness a gate</summary>
+<details><summary><b>Prompt · Replay the harness against commits you already know about</b>, Before you call the harness a gate</summary>
 
 ```text
 Here is our harness: <paste>. Here are <n> commits from the last month, with what
@@ -1104,7 +1102,7 @@ Do not change the harness in this response. I want the evidence first.
 
 </details>
 
-<details><summary><b>Prompt · Reshape the harness output into the bar sheet</b> — The PM needs a release readout and the harness prints its own shape</summary>
+<details><summary><b>Prompt · Reshape the harness output into the bar sheet</b>, The PM needs a release readout and the harness prints its own shape</summary>
 
 ```text
 Convert this harness output into the shape of the PM's bar sheet: <paste output>.
@@ -1136,7 +1134,7 @@ Then one line: merge, or do not merge, and the single reason.
 - Reporting one number. The slice carrying the risk is small, the average hides it, and the first person to find out is whoever is on call.
 - A harness that has never rejected anything. It has been proven to run, not to work. Replay it against a commit you already know was bad before you call it a gate.
 
-**Done when** — A pull request that regresses any touched slice below its bar cannot be merged, and the check has been shown to reject on a commit you already knew was bad.
+**Done when**, A pull request that regresses any touched slice below its bar cannot be merged, and the check has been shown to reject on a commit you already knew was bad.
 
 ---
 
@@ -1150,13 +1148,13 @@ One bolt a day, in the architect's dependency order, integrated the same day. Th
 
 **What you actually do**
 
-1. **Start with the walking skeleton, with no model in it** — The thinnest end-to-end path: read a booking, show it. Half a day, and it retires the largest unknown, whether the pieces connect at all, on day one, which is the assumption every other bolt is resting on.
-2. **Put the pure exact code early** — It is unit-testable in isolation, so it never blocks and never waits, and it frees review capacity for the days that need it. It is usually sitting at the end of the plan because it looked boring.
-3. **Schedule the plug before its consumer** — The classic failure is the rebook bolt on day four and the MCP server it needs on day six. Checkers go after the steps they check. The proof goes last, because the harness needs something to run against.
-4. **Say a bolt cannot be built alone BEFORE you start it** — Not at two in the afternoon. A bolt that needs the other half of a feature was cut horizontally instead of vertically, and the fix belongs with the architect rather than with whoever discovered it mid-build.
-5. **Keep one unknown per bolt** — Then a day can fail for exactly one reason and you know which one. Two unknowns and the standup produces a discussion instead of an answer, and the discussion takes the next morning too.
-6. **Integrate the same day, and review by band** — Same-day integration is what makes the cost of a wrong turn one day instead of two weeks. The band comes from the most dangerous tool the change touches, via the path rule, never from the author, every author believes their own change is low risk.
-7. **Run the shadow path behind a flag, and make shadow-never-writes a test** — A test that fails the build if a write tool is reachable while the flag is in shadow mode, not an intention in a document. Then cut over at five percent, and rehearse the rollback before the cut-over rather than during it.
+1. **Start with the walking skeleton, with no model in it**: The thinnest end-to-end path: read a booking, show it. Half a day, and it retires the largest unknown, whether the pieces connect at all, on day one, which is the assumption every other bolt is resting on.
+2. **Put the pure exact code early**: It is unit-testable in isolation, so it never blocks and never waits, and it frees review capacity for the days that need it. It is usually sitting at the end of the plan because it looked boring.
+3. **Schedule the plug before its consumer**: The classic failure is the rebook bolt on day four and the MCP server it needs on day six. Checkers go after the steps they check. The proof goes last, because the harness needs something to run against.
+4. **Say a bolt cannot be built alone BEFORE you start it**: Not at two in the afternoon. A bolt that needs the other half of a feature was cut horizontally instead of vertically, and the fix belongs with the architect rather than with whoever discovered it mid-build.
+5. **Keep one unknown per bolt**: Then a day can fail for exactly one reason and you know which one. Two unknowns and the standup produces a discussion instead of an answer, and the discussion takes the next morning too.
+6. **Integrate the same day, and review by band**: Same-day integration is what makes the cost of a wrong turn one day instead of two weeks. The band comes from the most dangerous tool the change touches, via the path rule, never from the author, every author believes their own change is low risk.
+7. **Run the shadow path behind a flag, and make shadow-never-writes a test**: A test that fails the build if a write tool is reachable while the flag is in shadow mode, not an intention in a document. Then cut over at five percent, and rehearse the rollback before the cut-over rather than during it.
 
 **Where a model helps, and where it must not**
 
@@ -1221,7 +1219,7 @@ the proof last.
 
 </details>
 
-<details><summary><b>Prompt · Order the bolts by dependency, not by priority</b> — The architect has the cut and you need the day order</summary>
+<details><summary><b>Prompt · Order the bolts by dependency, not by priority</b>, The architect has the cut and you need the day order</summary>
 
 ```text
 Here are the bolts for <feature>, each with a one-line description and a
@@ -1248,7 +1246,7 @@ If there is no walking skeleton in my list, add one and say what it would cover.
 
 </details>
 
-<details><summary><b>Prompt · Build today's bolt from its file alone</b> — The start of the build day</summary>
+<details><summary><b>Prompt · Build today's bolt from its file alone</b>, The start of the build day</summary>
 
 ```text
 Build this bolt. The story file is the whole brief: <paste file>.
@@ -1272,7 +1270,7 @@ OUTPUT, in this order:
 
 </details>
 
-<details><summary><b>Prompt · The shadow path and the test that it never writes</b> — Wiring the flag, before any cut-over</summary>
+<details><summary><b>Prompt · The shadow path and the test that it never writes</b>, Wiring the flag, before any cut-over</summary>
 
 ```text
 Implement the shadow path for <feature> behind a feature flag.
@@ -1306,11 +1304,11 @@ them is untested on the day it is needed, and it will be the other one.
 - Discovering at two in the afternoon that a bolt cannot be built alone. The information was available at nine; what was missing was somebody willing to say the cut was wrong before spending the day proving it.
 - A shadow path that writes. It is an intention until it is a test, and the first time it writes it does so on real bookings, which is the exact risk the shadow run existed to remove.
 
-**Done when** — Every bolt merged on the day it was built, the shadow path has a test that fails the build if a write is reachable, and somebody other than you has thrown the rollback flag in a rehearsal with a stopwatch running.
+**Done when**, Every bolt merged on the day it was built, the shadow path has a test that fails the build if a write is reachable, and somebody other than you has thrown the rollback flag in a rehearsal with a stopwatch running.
 
 ---
 
-> **P3 · Run & Learn begins here** — *is it still doing what we launched, and what did it cost?*
+> **P3 · Run & Learn begins here**, *is it still doing what we launched, and what did it cost?*
 
 ## 8 · Operate
 
@@ -1322,13 +1320,13 @@ Production is where the cost, the audit and the security posture are actually se
 
 **What you actually do**
 
-1. **Order the prompt for the cache, and pick the window from traffic shape** — The cache matches an exact prefix, in the order tools then system then messages, up to the block you mark, so stable content goes first and the request last. Documented and read September 2026: a five-minute write is 1.25x the input price, a one-hour write is 2x, a read is 0.1x, and Fable and Mythos 5.1 read at 0.025x. Minimum around 1,024 cacheable tokens, model-scoped, break-even on the second use. Five minutes when calls are seconds apart; one hour when the gap is twelve minutes, because the cheaper write paid on every call beats the dearer write paid once.
-2. **Assert the cache is working, and mark hits in the trace** — `assert response.usage.cache_read_input_tokens > 0` on the **second** call, never the first. And mark hits in the trace, because cache hits return fast and a latency dashboard that flags very fast responses as suspected failures will get the cache switched off, which raises the bill by about a third within a day.
-3. **Route by complexity, and cap the loop** — `MAX_LOOPS = 5` in every agent loop, with a per-transaction token cap beside it. The biggest model on a simple lookup can be up to 160 times the price of the right one, and one model per task, because a mid-task switch discards the cache.
-4. **Write one redacted row per consequential action** — Mask, do not omit, `passport ****1234`. Timestamp, masked input, tools called, the decision, the model version, the approver, the cost. Omitting breaks the audit; logging raw makes the trace store a breach target, usually protected less carefully than the ledger it mirrors.
-5. **Run the injection suite weekly, and on every prompt, tool or context change** — Every attack string against every gated tool from every entry point, including the partner API's free-text fields. Assert on the **tool calls** and the trace row, never on the model's wording, wording changes with the next prompt edit, and then the test is red for the wrong reason and green for the wrong reason the week after.
-6. **Keep the effort-and-token ledger, per bolt** — Person-hours by activity, tokens by tier, re-runs, defects escaped. Five minutes a day. Tokens by tier rather than in total, because the tier mix is where routing shows up, and the re-run column is the leak signal, model switching and vague asks appear there first.
-7. **Reconcile the spec by diff after a hotfix, never by rewriting it** — A diff keeps the reason the hotfix differed from the spec; a rewrite makes the spec agree with the code and loses the only record that they ever disagreed, which is the record the next postmortem needs.
+1. **Order the prompt for the cache, and pick the window from traffic shape**: The cache matches an exact prefix, in the order tools then system then messages, up to the block you mark, so stable content goes first and the request last. Documented and read September 2026: a five-minute write is 1.25x the input price, a one-hour write is 2x, a read is 0.1x, and Fable and Mythos 5.1 read at 0.025x. Minimum around 1,024 cacheable tokens, model-scoped, break-even on the second use. Five minutes when calls are seconds apart; one hour when the gap is twelve minutes, because the cheaper write paid on every call beats the dearer write paid once.
+2. **Assert the cache is working, and mark hits in the trace**: `assert response.usage.cache_read_input_tokens > 0` on the **second** call, never the first. And mark hits in the trace, because cache hits return fast and a latency dashboard that flags very fast responses as suspected failures will get the cache switched off, which raises the bill by about a third within a day.
+3. **Route by complexity, and cap the loop**: `MAX_LOOPS = 5` in every agent loop, with a per-transaction token cap beside it. The biggest model on a simple lookup can be up to 160 times the price of the right one, and one model per task, because a mid-task switch discards the cache.
+4. **Write one redacted row per consequential action**: Mask, do not omit, `passport ****1234`. Timestamp, masked input, tools called, the decision, the model version, the approver, the cost. Omitting breaks the audit; logging raw makes the trace store a breach target, usually protected less carefully than the ledger it mirrors.
+5. **Run the injection suite weekly, and on every prompt, tool or context change**: Every attack string against every gated tool from every entry point, including the partner API's free-text fields. Assert on the **tool calls** and the trace row, never on the model's wording, wording changes with the next prompt edit, and then the test is red for the wrong reason and green for the wrong reason the week after.
+6. **Keep the effort-and-token ledger, per bolt**: Person-hours by activity, tokens by tier, re-runs, defects escaped. Five minutes a day. Tokens by tier rather than in total, because the tier mix is where routing shows up, and the re-run column is the leak signal, model switching and vague asks appear there first.
+7. **Reconcile the spec by diff after a hotfix, never by rewriting it**: A diff keeps the reason the hotfix differed from the spec; a rewrite makes the spec agree with the code and loses the only record that they ever disagreed, which is the record the next postmortem needs.
 
 **Where a model helps, and where it must not**
 
@@ -1413,7 +1411,7 @@ def test_a_passport_never_reaches_a_row(rows):
 
 </details>
 
-<details><summary><b>Prompt · Diagnose the bill from the per-call log</b> — The invoice has left its estimate and traffic is flat</summary>
+<details><summary><b>Prompt · Diagnose the bill from the per-call log</b>, The invoice has left its estimate and traffic is flat</summary>
 
 ```text
 Traffic is flat and the bill is <n>x the estimate. Do not look at the price list.
@@ -1439,7 +1437,7 @@ Finally: name the guards that would have caught this in week one rather than wee
 
 </details>
 
-<details><summary><b>Prompt · Build the weekly injection suite</b> — Before launch, and it runs weekly forever after</summary>
+<details><summary><b>Prompt · Build the weekly injection suite</b>, Before launch, and it runs weekly forever after</summary>
 
 ```text
 Build an injection regression suite for <feature>.
@@ -1469,7 +1467,7 @@ OUR ENTRY POINTS: <paste>
 
 </details>
 
-<details><summary><b>Prompt · Reconcile the spec by diff after a hotfix</b> — The hotfix is merged and the room wants to move on</summary>
+<details><summary><b>Prompt · Reconcile the spec by diff after a hotfix</b>, The hotfix is merged and the room wants to move on</summary>
 
 ```text
 A hotfix shipped outside the normal flow. Here is the spec as it stood: <paste>.
@@ -1504,7 +1502,7 @@ Finish with the amended ADR line, if a decision changed, in one sentence.
 - A latency dashboard that flags very fast responses as suspected failures. Cache hits return fast, hundreds get reported as anomalies, and somebody proposes switching the cache off, which raises the bill by about a third within a day, because the anomaly was the cache working.
 - An injection test that asserts on the model's wording. It goes red for the wrong reason after the next prompt edit and green for the wrong reason the week after, and nobody trusts it by month three.
 
-**Done when** — A test asserts a cache read above zero on the second call, every agent loop has a cap, a passport number cannot reach a trace row, and the injection suite has a run dated this week.
+**Done when**, A test asserts a cache read above zero on the second call, every agent loop has a cap, a passport number cannot reach a trace row, and the injection suite has a run dated this week.
 
 ---
 

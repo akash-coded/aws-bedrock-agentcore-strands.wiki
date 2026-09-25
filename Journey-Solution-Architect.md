@@ -1,14 +1,12 @@
 # Solution architect · the journey, end to end
 
-<!-- tutorial:lesson -->*The short version is the lesson **[For solution architects](https://akash-coded.github.io/aws-bedrock-agentcore-strands/learn/agentic-pdlc-for-solution-architects/)** — the whole role in one sitting. This page goes deeper.*<!-- /tutorial:lesson -->
-
 **From requirements to a system that holds**
 
 8 steps · 55 sub-steps · 8 templates · 24 prompts
 
 This is the reading copy. The [interactive version](https://akash-coded.github.io/aws-bedrock-agentcore-strands/solution-architect/) has a copy button on every template and prompt, which is what you want when you are actually doing the work.
 
-This page is the walk. For the standing definition of the job — what you own, what you may settle alone, what crosses your desk and how the role fails — see [Role Solution Architect](Role-Solution-Architect).
+This page is the walk. For the standing definition of the job, what you own, what you may settle alone, what crosses your desk and how the role fails, see [Role Solution Architect](Role-Solution-Architect).
 
 ---
 
@@ -31,19 +29,19 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 | # | Phase | Step | What it produces |
 | --- | --- | --- | --- |
-| 1 | P0 | [**Elicit** — Run two discovery meetings and credit every line](#1--elicit) | Credited requirements email |
-| 2 | P0 | [**Constrain** — Sort the constraints, then write every NFR as a scenario](#2--constrain) | Constraint register + candidate NFR scenarios |
-| 3 | P1 | [**Map** — Tag every step exact, best-guess or consequential](#3--map) | Exact / best-guess / consequential map |
-| 4 | P1 | [**Shape** — Decide how many agents, and how deep the process runs](#4--shape) | Agent-fit and process-depth decision |
-| 5 | P1 | [**Decide** — Merge the utility trees, then write only the ADRs that earn one](#5--decide) | Ratified NFR sheet + the ADRs at the sensitivity points |
-| 6 | P1 | [**Bound** — Set the authority budget before the token budget](#6--bound) | Authority budget + gate map |
-| 7 | P1 | [**Detail** — Layer the context, wrap the system, place the checker](#7--detail) | Layered context spec + server schema + checker placement |
-| — | P2 | *Answers against the map; does not re-open it* | — |
-| 8 | P3 | [**Evolve** — Make the running system cheap, auditable and able to redesign itself](#8--evolve) | Caching and routing config · redacted trace spec · the incident ADR |
+| 1 | P0 | [**Elicit**, Run two discovery meetings and credit every line](#1--elicit) | Credited requirements email |
+| 2 | P0 | [**Constrain**, Sort the constraints, then write every NFR as a scenario](#2--constrain) | Constraint register + candidate NFR scenarios |
+| 3 | P1 | [**Map**, Tag every step exact, best-guess or consequential](#3--map) | Exact / best-guess / consequential map |
+| 4 | P1 | [**Shape**, Decide how many agents, and how deep the process runs](#4--shape) | Agent-fit and process-depth decision |
+| 5 | P1 | [**Decide**, Merge the utility trees, then write only the ADRs that earn one](#5--decide) | Ratified NFR sheet + the ADRs at the sensitivity points |
+| 6 | P1 | [**Bound**, Set the authority budget before the token budget](#6--bound) | Authority budget + gate map |
+| 7 | P1 | [**Detail**, Layer the context, wrap the system, place the checker](#7--detail) | Layered context spec + server schema + checker placement |
+|  —  | P2 | *Answers against the map; does not re-open it* |  —  |
+| 8 | P3 | [**Evolve**, Make the running system cheap, auditable and able to redesign itself](#8--evolve) | Caching and routing config · redacted trace spec · the incident ADR |
 
 ## What is yours, and what is not
 
-| Yours to own | Not yours — stop signing these |
+| Yours to own | Not yours, stop signing these |
 | --- | --- |
 | The **ratified NFRs**, their sensitivity points, and the workshop that produces them | The **intent** and **release** gates. Those are the product manager's, and your name on them dilutes the two you do hold |
 | The **exact / best-guess / consequential map**, and the proof each kind needs | Temperature, top-p, framework version, SDK call shape, you specify behaviours, engineering picks the knobs, and a knob in a design document is wrong at the next release |
@@ -58,7 +56,7 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 ---
 
-> **P0 · Frame begins here** — *is this worth doing, is it AI at all, and how much may the machine do?*
+> **P0 · Frame begins here**, *is this worth doing, is it AI at all, and how much may the machine do?*
 
 ## 1 · Elicit
 
@@ -70,12 +68,12 @@ Six people have a say, and putting all six in one room first is the mistake. You
 
 **What you actually do**
 
-1. **Split discovery in two, by proximity to the work** — The three most senior give you cost and control and no frontline view; the three closest to the work give you speed and systems and no compliance view. Either order works. What does not work is one room of six.
-2. **Read every requirement back, with the name attached** — Eleven minutes for thirty-one lines. The duplicates get read out four times and nobody objects, because each of the four belongs to somebody sitting there.
-3. **Refuse to consolidate on the whiteboard** — Live consolidation produces twelve clean lines and two people who spend the project believing theirs was deleted. Consolidation is an editing job and it belongs in the email, where the reasoning can sit beside it.
-4. **Send all the lines, credited, duplicates kept** — The consolidation goes underneath with its rationale. Sending only the twelve saves one page and costs an afternoon of replies, all asking the same question.
-5. **Flag the requirements that describe a model's behaviour** — Usually three of them. They cannot be satisfied by a function, and their acceptance will be a measured share rather than a pass or a fail, so the shape is settled here instead of argued in the sprint that has to test them.
-6. **Write down who was not in either room** — Name them, name the constraint they hold, and book the meeting. An unheard stakeholder is a late constraint, and a late constraint re-opens NFRs that were already ratified.
+1. **Split discovery in two, by proximity to the work**: The three most senior give you cost and control and no frontline view; the three closest to the work give you speed and systems and no compliance view. Either order works. What does not work is one room of six.
+2. **Read every requirement back, with the name attached**: Eleven minutes for thirty-one lines. The duplicates get read out four times and nobody objects, because each of the four belongs to somebody sitting there.
+3. **Refuse to consolidate on the whiteboard**: Live consolidation produces twelve clean lines and two people who spend the project believing theirs was deleted. Consolidation is an editing job and it belongs in the email, where the reasoning can sit beside it.
+4. **Send all the lines, credited, duplicates kept**: The consolidation goes underneath with its rationale. Sending only the twelve saves one page and costs an afternoon of replies, all asking the same question.
+5. **Flag the requirements that describe a model's behaviour**: Usually three of them. They cannot be satisfied by a function, and their acceptance will be a measured share rather than a pass or a fail, so the shape is settled here instead of argued in the sprint that has to test them.
+6. **Write down who was not in either room**: Name them, name the constraint they hold, and book the meeting. An unheard stakeholder is a late constraint, and a late constraint re-opens NFRs that were already ratified.
 
 **Where a model helps, and where it must not**
 
@@ -152,7 +150,7 @@ credited to the wrong person, that correction is free now and expensive in week 
 
 </details>
 
-<details><summary><b>Prompt · Consolidate two discovery transcripts, credit intact</b> — After the second meeting, before you write the email</summary>
+<details><summary><b>Prompt · Consolidate two discovery transcripts, credit intact</b>, After the second meeting, before you write the email</summary>
 
 ```text
 You are helping a solution architect consolidate two discovery meetings about
@@ -182,7 +180,7 @@ TRANSCRIPT 2, <who was in the room>:
 
 </details>
 
-<details><summary><b>Prompt · Build the consolidation map, and prove it is complete</b> — You have the full credited list and need the short one</summary>
+<details><summary><b>Prompt · Build the consolidation map, and prove it is complete</b>, You have the full credited list and need the short one</summary>
 
 ```text
 Here is the full credited requirement list: <paste>.
@@ -207,7 +205,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Find the requirements that describe a model's behaviour</b> — Before the constraint review, so acceptance is shaped correctly</summary>
+<details><summary><b>Prompt · Find the requirements that describe a model's behaviour</b>, Before the constraint review, so acceptance is shaped correctly</summary>
 
 ```text
 Below is a consolidated functional requirement list: <paste>.
@@ -244,7 +242,7 @@ list has not been consolidated tightly enough.
 - Consolidating live, in front of everyone. The whiteboard version looks efficient and it produces two stakeholders who believe their requirement was deleted, which surfaces as resistance later.
 - Sending only the consolidated list. It saves one page and costs an afternoon of replies, and every reply is the same question about where a line went.
 
-**Done when** — Any of the six can open the email, find their own words verbatim with their name beside them, and follow the line to the consolidated requirement it became.
+**Done when**, Any of the six can open the email, find their own words verbatim with their name beside them, and follow the line to the consolidated requirement it became.
 
 ---
 
@@ -258,13 +256,13 @@ A constraint can make a quality target impossible, so constraints come first, an
 
 **What you actually do**
 
-1. **Sort every constraint into technical, regulatory or commercial** — The type is not a filing convenience. Regulatory becomes a typed parameter, technical forces an adapter or a server in front of something, commercial bounds the model tier and therefore the latency you can promise.
-2. **Strike the motivations that are pretending to be constraints** — *No headcount this year* does not bound the design; it is the reason the assistant exists, and it belongs in the pain register. The test is whether the line names a design it rules out.
-3. **Turn each regulatory constraint into a number and a place** — Refunds over $400 need a named approver is a number and a location, a typed parameter and a token the model cannot mint. Left as a sentence it stays a sentence, and a sentence is what a postmortem finds missing.
-4. **Write every candidate NFR in six parts** — Source, stimulus, artefact, environment, response, measure. The part everyone omits is environment (under what load, at what hour, in what degraded state) and its absence is precisely what makes a latency target arguable for two hours.
-5. **Add autonomy level and cost per case to the candidate list** — Both are quality attributes and both are measurable. A ratified cost per case is what makes an unexpected bill a monitored number with an alert rather than a surprise arriving four weeks late.
-6. **Ground every measure in something real before the workshop** — Pull the current P95 from the request log. A measure invented in the room is ratified in the room and missed in production, and nobody can say when it became unachievable.
-7. **Hold the constraint review before anything is ratified** — Ratify first and add constraints after, and the room signs a latency target the legacy adapter cannot meet. Then the workshop is held twice, with the same six people.
+1. **Sort every constraint into technical, regulatory or commercial**: The type is not a filing convenience. Regulatory becomes a typed parameter, technical forces an adapter or a server in front of something, commercial bounds the model tier and therefore the latency you can promise.
+2. **Strike the motivations that are pretending to be constraints**: *No headcount this year* does not bound the design; it is the reason the assistant exists, and it belongs in the pain register. The test is whether the line names a design it rules out.
+3. **Turn each regulatory constraint into a number and a place**: Refunds over $400 need a named approver is a number and a location, a typed parameter and a token the model cannot mint. Left as a sentence it stays a sentence, and a sentence is what a postmortem finds missing.
+4. **Write every candidate NFR in six parts**: Source, stimulus, artefact, environment, response, measure. The part everyone omits is environment (under what load, at what hour, in what degraded state) and its absence is precisely what makes a latency target arguable for two hours.
+5. **Add autonomy level and cost per case to the candidate list**: Both are quality attributes and both are measurable. A ratified cost per case is what makes an unexpected bill a monitored number with an alert rather than a surprise arriving four weeks late.
+6. **Ground every measure in something real before the workshop**: Pull the current P95 from the request log. A measure invented in the room is ratified in the room and missed in production, and nobody can say when it became unachievable.
+7. **Hold the constraint review before anything is ratified**: Ratify first and add constraints after, and the room signs a latency target the legacy adapter cannot meet. Then the workshop is held twice, with the same six people.
 
 **Where a model helps, and where it must not**
 
@@ -350,7 +348,7 @@ _Constraint it must respect:_ <C-2, the adapter adds <n>s>
 
 </details>
 
-<details><summary><b>Prompt · Adjective to six-part scenario</b> — You have a list of quality requirements and none of them can be tested</summary>
+<details><summary><b>Prompt · Adjective to six-part scenario</b>, You have a list of quality requirements and none of them can be tested</summary>
 
 ```text
 Rewrite each quality requirement below as a six-part scenario.
@@ -382,7 +380,7 @@ REQUIREMENTS:
 
 </details>
 
-<details><summary><b>Prompt · Sort a constraint list, and test every line</b> — You have a dump of constraints from four sources</summary>
+<details><summary><b>Prompt · Sort a constraint list, and test every line</b>, You have a dump of constraints from four sources</summary>
 
 ```text
 Sort the lines below into TECHNICAL, REGULATORY, COMMERCIAL or NOT A CONSTRAINT.
@@ -409,7 +407,7 @@ LINES:
 
 </details>
 
-<details><summary><b>Prompt · Write the two NFRs everyone forgets</b> — Your candidate list is complete and you suspect it is not</summary>
+<details><summary><b>Prompt · Write the two NFRs everyone forgets</b>, Your candidate list is complete and you suspect it is not</summary>
 
 ```text
 I am writing candidate NFRs for <feature>. I have <n> so far, listed below.
@@ -447,11 +445,11 @@ MY CURRENT LIST:
 - An NFR that is an adjective. *Fast*, *reliable* and *secure* survive the workshop because nobody can disagree with them, and then they cannot be tested, ranked or traded against anything.
 - Leaving cost per case off the candidate list. It is the quality attribute that arrives as an invoice, and a number nobody ratified is a number nobody monitors.
 
-**Done when** — Every candidate NFR has all six parts with a statistic in the measure and a source for that number, and every line on the constraint register names a design it rules out.
+**Done when**, Every candidate NFR has all six parts with a statistic in the measure and a source for that number, and every line on the constraint register names a design it rules out.
 
 ---
 
-> **P1 · Design & Spec begins here** — *what exactly is being built, and under whose authority?*
+> **P1 · Design & Spec begins here**, *what exactly is being built, and under whose authority?*
 
 ## 3 · Map
 
@@ -463,13 +461,13 @@ The product manager sorted the feature. This is a judgement, this is arithmetic.
 
 **What you actually do**
 
-1. **List steps, not features** — Read the booking, find candidates, compute the fare difference, check eligibility, draft the message, rebook, refund. Seven rows for one feature is normal, and the rows are where the design actually lives.
-2. **Tag each step exact, best-guess or consequential** — Exact means right every single time. Best-guess means right a share of the time. Consequential means it changes something real, and a step is often consequential as well as one of the other two rather than instead of it.
-3. **Fill the proof column before anything else** — A unit test, a measured share on a named slice, or a required confirmation. Engineering builds from the kind column and QA builds their test plan from the proof column, which is what makes an hour's work worth an hour.
-4. **Draw the data flow and mark where numbers cross** — Numbers flow from an exact step into a best-guess one and never the other way. Drawing the arrows is how you find the step that computes a value and then acts on it.
-5. **Apply the rule that never breaks** — The best-guess machine never does the exact math. The model may call the function and read the result; it never computes the value it then acts on. A fluent wrong number is the failure no prompt-level test catches, $80 when the ledger says $62.
-6. **Grep the prompts for calculate, compute and total** — Each hit is a function waiting to exist. It takes ten minutes and it is the most reliably productive ten minutes available to this role.
-7. **Hand the map to QA as their test plan** — The proof column is already the shape of their work: which steps need assertions, which need a golden slice with a bar, and which need a confirmation test that fails closed.
+1. **List steps, not features**: Read the booking, find candidates, compute the fare difference, check eligibility, draft the message, rebook, refund. Seven rows for one feature is normal, and the rows are where the design actually lives.
+2. **Tag each step exact, best-guess or consequential**: Exact means right every single time. Best-guess means right a share of the time. Consequential means it changes something real, and a step is often consequential as well as one of the other two rather than instead of it.
+3. **Fill the proof column before anything else**: A unit test, a measured share on a named slice, or a required confirmation. Engineering builds from the kind column and QA builds their test plan from the proof column, which is what makes an hour's work worth an hour.
+4. **Draw the data flow and mark where numbers cross**: Numbers flow from an exact step into a best-guess one and never the other way. Drawing the arrows is how you find the step that computes a value and then acts on it.
+5. **Apply the rule that never breaks**: The best-guess machine never does the exact math. The model may call the function and read the result; it never computes the value it then acts on. A fluent wrong number is the failure no prompt-level test catches, $80 when the ledger says $62.
+6. **Grep the prompts for calculate, compute and total**: Each hit is a function waiting to exist. It takes ten minutes and it is the most reliably productive ten minutes available to this role.
+7. **Hand the map to QA as their test plan**: The proof column is already the shape of their work: which steps need assertions, which need a golden slice with a bar, and which need a confirmation test that fails closed.
 
 **Where a model helps, and where it must not**
 
@@ -539,7 +537,7 @@ Acted-on values are the urgent list. Displayed-only values can wait a cycle.
 
 </details>
 
-<details><summary><b>Prompt · Tag a feature's steps, with the proof column</b> — You have the step list and need the map in front of engineering today</summary>
+<details><summary><b>Prompt · Tag a feature's steps, with the proof column</b>, You have the step list and need the map in front of engineering today</summary>
 
 ```text
 Tag every step of this feature. Use exactly three kinds.
@@ -573,7 +571,7 @@ STEPS:
 
 </details>
 
-<details><summary><b>Prompt · Find the arithmetic hiding in the prompts</b> — Monday morning, on any repository that already has an agent in it</summary>
+<details><summary><b>Prompt · Find the arithmetic hiding in the prompts</b>, Monday morning, on any repository that already has an agent in it</summary>
 
 ```text
 Search this repository for arithmetic that lives in a prompt instead of in code.
@@ -599,7 +597,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Split the step that does two things</b> — One step will not classify and the map is stuck on it</summary>
+<details><summary><b>Prompt · Split the step that does two things</b>, One step will not classify and the map is stuck on it</summary>
 
 ```text
 This step resisted classification as exact, best-guess or consequential:
@@ -633,7 +631,7 @@ classification felt hard, that reason is usually itself a finding.
 - A prompt that computes a number the agent then acts on. It fails fluently, with no exception and no red test, and the first person to notice is the passenger reading the wrong figure.
 - Filling the kind column and leaving the proof column for later. Later is the sprint where QA asks what good looks like for step four, and the answer gets invented under deadline pressure.
 
-**Done when** — Every step has a kind and a proof, and a grep of the prompts for arithmetic verbs and currency symbols returns nothing whose value the agent then acts on.
+**Done when**, Every step has a kind and a proof, and a grep of the prompts for arithmetic verbs and currency symbols returns nothing whose value the agent then acts on.
 
 ---
 
@@ -647,13 +645,13 @@ Leadership said agent-first and an engineer has built fifteen agents to show wha
 
 **What you actually do**
 
-1. **Start single, and put the burden of proof on the second agent** — One agent with its tools handles almost every feature. The default is not a preference; it is the only position that makes an addition explain itself.
-2. **Count the hand-offs before agreeing to any topology** — Five agents have ten possible hand-offs, fifteen have a hundred and five, and none of them appears in the diagram. Coordination cost grows faster than the work it splits.
-3. **Test every proposed agent against a fan-out tool** — Parallelism is a property of a **tool**, not of an agent count. Four partner searches run at once inside one call with zero hand-offs; as four agents they cost six.
-4. **Separate out the roles that are not agents at all** — The pricer is exact work and becomes a function. The reviewer is the one separation that usually earns itself, because independence is the entire mechanism of a checker.
-5. **Write the escalation condition as a limit with a number in it** — *We move to an orchestrator when a single context exceeds X on multi-leg international* is a decision. *We might need more agents later* is how a swarm comes back by default the first time somebody wants more speed.
-6. **Set the process depth per change, not per programme** — A one-line fix skips discovery and most design; a new subsystem runs everything; a regulatory rule change runs design and validation and no discovery. The living spec is the backbone on every row.
-7. **Put 'revisit at the trace review' on the record** — Shape is re-decided on evidence, and the evidence arrives in production. A shape decision with no review date hardens into an assumption nobody remembers making.
+1. **Start single, and put the burden of proof on the second agent**: One agent with its tools handles almost every feature. The default is not a preference; it is the only position that makes an addition explain itself.
+2. **Count the hand-offs before agreeing to any topology**: Five agents have ten possible hand-offs, fifteen have a hundred and five, and none of them appears in the diagram. Coordination cost grows faster than the work it splits.
+3. **Test every proposed agent against a fan-out tool**: Parallelism is a property of a **tool**, not of an agent count. Four partner searches run at once inside one call with zero hand-offs; as four agents they cost six.
+4. **Separate out the roles that are not agents at all**: The pricer is exact work and becomes a function. The reviewer is the one separation that usually earns itself, because independence is the entire mechanism of a checker.
+5. **Write the escalation condition as a limit with a number in it**: *We move to an orchestrator when a single context exceeds X on multi-leg international* is a decision. *We might need more agents later* is how a swarm comes back by default the first time somebody wants more speed.
+6. **Set the process depth per change, not per programme**: A one-line fix skips discovery and most design; a new subsystem runs everything; a regulatory rule change runs design and validation and no discovery. The living spec is the backbone on every row.
+7. **Put 'revisit at the trace review' on the record**: Shape is re-decided on evidence, and the evidence arrives in production. A shape decision with no review date hardens into an assumption nobody remembers making.
 
 **Where a model helps, and where it must not**
 
@@ -727,7 +725,7 @@ layered on only where the work is audited and multi-team. Depth flexes per chang
 
 </details>
 
-<details><summary><b>Prompt · Collapse a proposed topology</b> — Someone has proposed several agents and you have to answer today</summary>
+<details><summary><b>Prompt · Collapse a proposed topology</b>, Someone has proposed several agents and you have to answer today</summary>
 
 ```text
 Here is a proposed multi-agent design: <paste, including each agent's job>.
@@ -754,7 +752,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Write the escalation condition</b> — Before the shape decision goes on the record</summary>
+<details><summary><b>Prompt · Write the escalation condition</b>, Before the shape decision goes on the record</summary>
 
 ```text
 I am recording a single-agent design for <feature>. Write the escalation condition
@@ -781,7 +779,7 @@ latency budget, how many parallel calls the fan-out tool makes>
 
 </details>
 
-<details><summary><b>Prompt · Assign a depth row to this week's changes</b> — The team wants one process for everything</summary>
+<details><summary><b>Prompt · Assign a depth row to this week's changes</b>, The team wants one process for everything</summary>
 
 ```text
 Here are the changes my team has in flight: <paste, one per line>.
@@ -816,7 +814,7 @@ RULES:
 - Buying parallelism with agents. Four partner searches run at once inside one fan-out tool with no hand-offs at all; as four agents they cost six hand-offs, a coordinator and four contexts.
 - One process weight for the whole programme. Heavy ceremony on a one-line fix is twelve personas between an engineer and a change, and light ceremony on the audited module is the audit finding.
 
-**Done when** — The record states a number of agents, the hand-off count that number implies, and a limit with a figure in it that would justify the next one.
+**Done when**, The record states a number of agents, the hand-off count that number implies, and a limit with a figure in it that would justify the next one.
 
 ---
 
@@ -830,13 +828,13 @@ Nine candidates, six people, two hours. Without the trees the room argues about 
 
 **What you actually do**
 
-1. **Score every candidate on value and complexity, per stakeholder** — One to three on each, from each person's own point of view. The scoring is quick; the value is that two people who would have argued now disagree in a column you can read.
-2. **Compute priority = value × (4 − complexity) and merge the trees** — The formula rewards high value at low difficulty, which is the order a workshop should actually take things in. Merging is what turns six opinions into one agenda.
-3. **Mark every gap of five or more as a conflict** — Below five it is a difference of emphasis and the room will settle it in a minute. At five and above there is a genuine trade-off underneath, and that is what a record is for.
-4. **Ratify the uncontested candidates first, as one block** — Six go through in twenty minutes because the trees already agree. Working down the list in order at thirteen minutes each runs out of time precisely on the conflicts.
-5. **Name the sensitivity points and give each a date for its record** — A sensitivity point is rated high on both importance and difficulty: one design decision changes the outcome. Stop at the ratified list and in week three somebody re-opens the model tier with no record of why it was settled.
-6. **Write a record only where there was a trade-off** — An ADR is earned by a decision that could reasonably have gone the other way. A record for every decision is the same as none, because the three that matter are unfindable.
-7. **Run build, buy or borrow as a matrix, a three-year cost, a door and a flip test** — Weights come from the ratified NFRs, so you are not inventing them. Count the people and not just the licence, and assess whether the decision is a one-way door before you let the score decide.
+1. **Score every candidate on value and complexity, per stakeholder**: One to three on each, from each person's own point of view. The scoring is quick; the value is that two people who would have argued now disagree in a column you can read.
+2. **Compute priority = value × (4 − complexity) and merge the trees**: The formula rewards high value at low difficulty, which is the order a workshop should actually take things in. Merging is what turns six opinions into one agenda.
+3. **Mark every gap of five or more as a conflict**: Below five it is a difference of emphasis and the room will settle it in a minute. At five and above there is a genuine trade-off underneath, and that is what a record is for.
+4. **Ratify the uncontested candidates first, as one block**: Six go through in twenty minutes because the trees already agree. Working down the list in order at thirteen minutes each runs out of time precisely on the conflicts.
+5. **Name the sensitivity points and give each a date for its record**: A sensitivity point is rated high on both importance and difficulty: one design decision changes the outcome. Stop at the ratified list and in week three somebody re-opens the model tier with no record of why it was settled.
+6. **Write a record only where there was a trade-off**: An ADR is earned by a decision that could reasonably have gone the other way. A record for every decision is the same as none, because the three that matter are unfindable.
+7. **Run build, buy or borrow as a matrix, a three-year cost, a door and a flip test**: Weights come from the ratified NFRs, so you are not inventing them. Count the people and not just the licence, and assess whether the decision is a one-way door before you let the score decide.
 
 **Where a model helps, and where it must not**
 
@@ -917,7 +915,7 @@ one-way-ish, and the exit cost grows every month>
 
 </details>
 
-<details><summary><b>Prompt · Merge the utility trees and find the conflicts</b> — You have every stakeholder's scores and the workshop is tomorrow</summary>
+<details><summary><b>Prompt · Merge the utility trees and find the conflicts</b>, You have every stakeholder's scores and the workshop is tomorrow</summary>
 
 ```text
 Merge these stakeholder utility trees and find the conflicts.
@@ -949,7 +947,7 @@ SCORES:
 
 </details>
 
-<details><summary><b>Prompt · Score build, buy or borrow, and run the flip test</b> — A framework or platform decision is on the table</summary>
+<details><summary><b>Prompt · Score build, buy or borrow, and run the flip test</b>, A framework or platform decision is on the table</summary>
 
 ```text
 Score this decision as a weighted matrix, then test how firm the answer is.
@@ -978,7 +976,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Draft the ADR, with the rejections argued from the numbers</b> — The decision is made and the record is what makes it stay made</summary>
+<details><summary><b>Prompt · Draft the ADR, with the rejections argued from the numbers</b>, The decision is made and the record is what makes it stay made</summary>
 
 ```text
 Draft an architecture decision record from my notes below.
@@ -1017,7 +1015,7 @@ MY NOTES:
 - A record for every decision. Forty in a week and the three that mattered cannot be found; an ADR is earned by a trade-off, not by a meeting having happened.
 - A record with no rejected options. It reads as a preference, and the first incident re-litigates it from the beginning because there is nothing on paper to defend.
 
-**Done when** — Every ratified NFR carries a number, every sensitivity point carries a dated record, and every record names what it rejected with the score that rejected it.
+**Done when**, Every ratified NFR carries a number, every sensitivity point carries a dated record, and every record names what it rejected with the score that rejected it.
 
 ---
 
@@ -1031,13 +1029,13 @@ The first question is not how much the agent may spend. It is **what it may chan
 
 **What you actually do**
 
-1. **List every tool the agent can call, before anyone sizes its tokens** — Authority comes first because it is the thing a budget cannot fix. An agent with a small token allowance and a refund tool is the dangerous configuration.
-2. **Band each tool R1 to R5 by what the action could damage** — Reversible draft, reversible change to real work, hard to reverse with a small blast radius, money or identity or policy, irreversible. The band belongs to the tool and is assigned once, so it is never argued per pull request.
-3. **Move every cap into the tool signature and delete it from the prompt** — An injected instruction can override a sentence. It cannot override a typed parameter that raises. This is a morning's work and it is the highest-value morning in P1.
-4. **Keep the sentence that explains the rule** — The prompt carries the policy and makes the agent behave well by default; the signature carries the enforcement and makes bad behaviour impossible. You want both, and confusing them is how a design lists five controls and enforces none.
-5. **Mint the confirmation token outside the model's reach** — A token the model can produce is not a gate. Bind it to the booking, the amount and the approver, give it an expiry, and write the test that a forged or reused one raises.
-6. **Tag every ingested text source untrusted, including partner APIs** — The partner is not attacking you; whoever can write into their free-text field might be. Trust is a property of the channel you control, not of the organisation at the other end of it.
-7. **Classify every open decision hard or soft, then give the soft ones a placeholder** — Four questions and one *no* makes it hard. A soft gate with no stub or interface layer behind it is a hard gate nobody has admitted to, and the build queues anyway.
+1. **List every tool the agent can call, before anyone sizes its tokens**: Authority comes first because it is the thing a budget cannot fix. An agent with a small token allowance and a refund tool is the dangerous configuration.
+2. **Band each tool R1 to R5 by what the action could damage**: Reversible draft, reversible change to real work, hard to reverse with a small blast radius, money or identity or policy, irreversible. The band belongs to the tool and is assigned once, so it is never argued per pull request.
+3. **Move every cap into the tool signature and delete it from the prompt**: An injected instruction can override a sentence. It cannot override a typed parameter that raises. This is a morning's work and it is the highest-value morning in P1.
+4. **Keep the sentence that explains the rule**: The prompt carries the policy and makes the agent behave well by default; the signature carries the enforcement and makes bad behaviour impossible. You want both, and confusing them is how a design lists five controls and enforces none.
+5. **Mint the confirmation token outside the model's reach**: A token the model can produce is not a gate. Bind it to the booking, the amount and the approver, give it an expiry, and write the test that a forged or reused one raises.
+6. **Tag every ingested text source untrusted, including partner APIs**: The partner is not attacking you; whoever can write into their free-text field might be. Trust is a property of the channel you control, not of the organisation at the other end of it.
+7. **Classify every open decision hard or soft, then give the soft ones a placeholder**: Four questions and one *no* makes it hard. A soft gate with no stub or interface layer behind it is a hard gate nobody has admitted to, and the build queues anyway.
 
 **Where a model helps, and where it must not**
 
@@ -1115,7 +1113,7 @@ Four questions, in order. **One "no" makes it hard.**
 
 </details>
 
-<details><summary><b>Prompt · Band a tool list by risk of action</b> — You have the tool surface and no bands yet</summary>
+<details><summary><b>Prompt · Band a tool list by risk of action</b>, You have the tool surface and no bands yet</summary>
 
 ```text
 Band every tool below on the R1-R5 ladder.
@@ -1146,7 +1144,7 @@ TOOLS:
 
 </details>
 
-<details><summary><b>Prompt · Move the caps out of the prompts, with the tests</b> — Monday morning, on any repository with an agent in it</summary>
+<details><summary><b>Prompt · Move the caps out of the prompts, with the tests</b>, Monday morning, on any repository with an agent in it</summary>
 
 ```text
 Search every prompt, system message and tool description in this repository for rules
@@ -1173,7 +1171,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Classify the open decisions hard or soft</b> — The build is queuing behind a list of open questions</summary>
+<details><summary><b>Prompt · Classify the open decisions hard or soft</b>, The build is queuing behind a list of open questions</summary>
 
 ```text
 Classify each open decision below. Ask the four questions IN ORDER and stop at the
@@ -1212,7 +1210,7 @@ DECISIONS:
 - A cap that lives in prompt text. It lowers a probability and closes no path, and it reads exactly like a control in a design review, which is the whole reason it is dangerous.
 - Treating every open decision as hard. The build queues behind eleven questions that could each have run behind a stub, and the delay gets blamed on governance rather than on the classification.
 
-**Done when** — A grep of every prompt returns no cap, no currency amount and no 'ask before', and each rule you removed has an over-cap or no-confirmation test standing in its place.
+**Done when**, A grep of every prompt returns no cap, no currency amount and no 'ask before', and each rule you removed has an over-cap or no-confirmation test standing in its place.
 
 ---
 
@@ -1226,13 +1224,13 @@ Three details decide whether the design works, and none of them is visible in a 
 
 **What you actually do**
 
-1. **Draw the four context layers, each inherited by the one below** — Shared for org-wide standards, security and tone; domain for the business model; product for this application; task for this feature. A new product writes only the last two and onboards in a day instead of a week.
-2. **Name what is genuinely domain-level** — This is the layer teams forget and it holds most of the real reuse, the booking model, the fare rules, the things every product in the area needs and each one currently re-invents in its own prompt.
-3. **Make every override declare its reason and its scope** — A silent override is drift with a good explanation attached. Declared, it is a decision somebody can review; undeclared, it is the stale copy nobody can find.
-4. **Send the slice a task needs, never the whole stack** — Forty thousand tokens of standards in every call is both the bill and the quality problem: a bigger context makes answers worse, not better, and it is the habit that hides behind *for context*.
-5. **Wrap each system as one server with three primitives** — Tools are actions the model may invoke, resources are read-only data the application supplies, prompts are templates a person picks. Split reads from writes and require a confirmation on every write in the contract, not in the description.
-6. **Multiply the chain, do not average it** — Four steps at 90% is 66%, end to end wrong one time in three. Length is the enemy, so the first defence is removing a step, every step you remove multiplies back.
-7. **Place an independent checker after each costly, easy-to-miss generating step** — Independent means a different model, or the same model in a fresh context with an adversarial brief. A model reading its own output shares its own blind spots, which is exactly why *review your answer* does not work.
+1. **Draw the four context layers, each inherited by the one below**: Shared for org-wide standards, security and tone; domain for the business model; product for this application; task for this feature. A new product writes only the last two and onboards in a day instead of a week.
+2. **Name what is genuinely domain-level**: This is the layer teams forget and it holds most of the real reuse, the booking model, the fare rules, the things every product in the area needs and each one currently re-invents in its own prompt.
+3. **Make every override declare its reason and its scope**: A silent override is drift with a good explanation attached. Declared, it is a decision somebody can review; undeclared, it is the stale copy nobody can find.
+4. **Send the slice a task needs, never the whole stack**: Forty thousand tokens of standards in every call is both the bill and the quality problem: a bigger context makes answers worse, not better, and it is the habit that hides behind *for context*.
+5. **Wrap each system as one server with three primitives**: Tools are actions the model may invoke, resources are read-only data the application supplies, prompts are templates a person picks. Split reads from writes and require a confirmation on every write in the contract, not in the description.
+6. **Multiply the chain, do not average it**: Four steps at 90% is 66%, end to end wrong one time in three. Length is the enemy, so the first defence is removing a step, every step you remove multiplies back.
+7. **Place an independent checker after each costly, easy-to-miss generating step**: Independent means a different model, or the same model in a fresh context with an adversarial brief. A model reading its own output shares its own blind spots, which is exactly why *review your answer* does not work.
 
 **Where a model helps, and where it must not**
 
@@ -1311,7 +1309,7 @@ every stated constraint? List the violations. Do not rewrite.>
 
 </details>
 
-<details><summary><b>Prompt · Sort a prompt dump into context layers</b> — Every product pastes the same forty pages and one copy has gone stale</summary>
+<details><summary><b>Prompt · Sort a prompt dump into context layers</b>, Every product pastes the same forty pages and one copy has gone stale</summary>
 
 ```text
 Below is everything currently pasted into the prompts of <product>.
@@ -1343,7 +1341,7 @@ PROMPT DUMP:
 
 </details>
 
-<details><summary><b>Prompt · Draft the server schema, reads open and writes gated</b> — Before anyone writes a third custom integration to the same system</summary>
+<details><summary><b>Prompt · Draft the server schema, reads open and writes gated</b>, Before anyone writes a third custom integration to the same system</summary>
 
 ```text
 Design a single server exposing <system> to any compliant AI client.
@@ -1376,7 +1374,7 @@ SYSTEM: <the API surface, or a link to it>
 
 </details>
 
-<details><summary><b>Prompt · Compute the chain and place the checkers</b> — Engineering says ninety percent is solid</summary>
+<details><summary><b>Prompt · Compute the chain and place the checkers</b>, Engineering says ninety percent is solid</summary>
 
 ```text
 Here are the steps of <feature>, with each best-guess step's measured or estimated
@@ -1415,13 +1413,13 @@ RULES:
 - One broad tool with an action parameter. It looks tidy in the schema, and it means every path through it carries the authority of the most dangerous action it can reach.
 - A checker reading its own output in its own context. It shares the blind spots that produced the error, so it returns a confident yes and the chain keeps its 66%.
 
-**Done when** — Every rule has exactly one place it can be edited, every write tool requires a confirmation the model cannot mint, and the chain accuracy is a multiplication with a checker after each step whose errors are expensive and invisible.
+**Done when**, Every rule has exactly one place it can be edited, every write tool requires a confirmation the model cannot mint, and the chain accuracy is a multiplication with a checker after each step whose errors are expensive and invisible.
 
 ---
 
-> **P3 · Run & Learn begins here** — *is it still doing what we launched, and what did it cost?*
+> **P3 · Run & Learn begins here**, *is it still doing what we launched, and what did it cost?*
 
-> ⛔ **The hard gate — P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without — [why](The-Agentic-PDLC).
+> ⛔ **The hard gate. P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without. [why](The-Agentic-PDLC).
 
 ## 8 · Evolve
 
@@ -1433,13 +1431,13 @@ Three things decide whether an architecture survives contact with production. Th
 
 **What you actually do**
 
-1. **Lay the prompt out for the cache, with the marker on the last stable block** — The cache matches an exact prefix in the order tools, system, messages. Put the passenger's request first *for emphasis* and no two calls share a prefix, so caching is switched on and never hits.
-2. **Count the reuse before turning caching on** — cost with cache = ( w + 0.1 × (N − 1) ) × T × p against N × T × p without. The documented multipliers, read September 2026: a five-minute write is 1.25× input, a one-hour write 2×, a read 0.1×, and Fable and Mythos 5.1 read at 0.025×. Break-even is the **second** use; at one use it costs more.
-3. **Choose the window from the traffic pattern, not from the cheaper write** — Five minutes everywhere is the trap. On traffic arriving every twelve minutes the five-minute cache has always expired, so every call pays a write, and the cheaper write paid on every call costs more than the dearer write paid once.
-4. **Route by complexity and put a breaker on every loop** — A delay lookup should not cost what a multi-leg international rebooking costs. MAX_LOOPS = 5, then a hard stop and a hand-off, because no legitimate case needs fifty and a runaway burns until somebody notices.
-5. **Redact the trace, and mark the cache hits in it** — Masking keeps the decision replayable and the identifier out of the store; omitting the field breaks the audit. Then exclude cache hits from the latency alert, or a fast response gets reported as a suspected failure.
-6. **Rewrite every incident as the missing-control question** — Which control, if present, would have made this impossible? Reconstruct the state from that question rather than from the timeline, and the answer is an ADR and a tool signature rather than a ticket and a name.
-7. **Migrate legacy piece by piece, with a rule sheet where the docs are missing** — Score each module on risk, documentation, coupling, reversibility and how much it teaches; wrap it behind a clean interface, route a slice, grow the new, retire the old. Payments last, and never the whole codebase in one context.
+1. **Lay the prompt out for the cache, with the marker on the last stable block**: The cache matches an exact prefix in the order tools, system, messages. Put the passenger's request first *for emphasis* and no two calls share a prefix, so caching is switched on and never hits.
+2. **Count the reuse before turning caching on**: cost with cache = ( w + 0.1 × (N − 1) ) × T × p against N × T × p without. The documented multipliers, read September 2026: a five-minute write is 1.25× input, a one-hour write 2×, a read 0.1×, and Fable and Mythos 5.1 read at 0.025×. Break-even is the **second** use; at one use it costs more.
+3. **Choose the window from the traffic pattern, not from the cheaper write**: Five minutes everywhere is the trap. On traffic arriving every twelve minutes the five-minute cache has always expired, so every call pays a write, and the cheaper write paid on every call costs more than the dearer write paid once.
+4. **Route by complexity and put a breaker on every loop**: A delay lookup should not cost what a multi-leg international rebooking costs. MAX_LOOPS = 5, then a hard stop and a hand-off, because no legitimate case needs fifty and a runaway burns until somebody notices.
+5. **Redact the trace, and mark the cache hits in it**: Masking keeps the decision replayable and the identifier out of the store; omitting the field breaks the audit. Then exclude cache hits from the latency alert, or a fast response gets reported as a suspected failure.
+6. **Rewrite every incident as the missing-control question**: Which control, if present, would have made this impossible? Reconstruct the state from that question rather than from the timeline, and the answer is an ADR and a tool signature rather than a ticket and a name.
+7. **Migrate legacy piece by piece, with a rule sheet where the docs are missing**: Score each module on risk, documentation, coupling, reversibility and how much it teaches; wrap it behind a clean interface, route a slice, grow the new, retire the old. Payments last, and never the whole codebase in one context.
 
 **Where a model helps, and where it must not**
 
@@ -1522,7 +1520,7 @@ have detected it afterwards>
 
 </details>
 
-<details><summary><b>Prompt · Diagnose a bill that left its estimate</b> — The invoice has moved and traffic has not</summary>
+<details><summary><b>Prompt · Diagnose a bill that left its estimate</b>, The invoice has moved and traffic has not</summary>
 
 ```text
 My token bill is <n>x its estimate and traffic is flat. Diagnose it from the
@@ -1553,7 +1551,7 @@ RULES:
 
 </details>
 
-<details><summary><b>Prompt · Turn the incident into an enforced control</b> — After any incident, while the room is still discussing the input</summary>
+<details><summary><b>Prompt · Turn the incident into an enforced control</b>, After any incident, while the room is still discussing the input</summary>
 
 ```text
 Turn this incident into a design change. Use EXACTLY this structure.
@@ -1585,7 +1583,7 @@ INCIDENT:
 
 </details>
 
-<details><summary><b>Prompt · Extract a rule sheet from a legacy module</b> — A team lead wants to feed the whole codebase to the agent</summary>
+<details><summary><b>Prompt · Extract a rule sheet from a legacy module</b>, A team lead wants to feed the whole codebase to the agent</summary>
 
 ```text
 Extract a rule sheet from this legacy module, so an agent can read the intent
@@ -1626,7 +1624,7 @@ MODULE: <path>
 - A latency alert that flags cache hits as suspected failures. It reports hundreds of them, somebody proposes switching the cache off, and the bill rises by about a third within a day because the anomaly was the cache working.
 - A postmortem that ends in a name, or in a better prompt. Neither is a control, and the next incident of the same class is already scheduled.
 
-**Done when** — The second call on a live prompt reports cache tokens read, a runaway loop stops at five, a passport number never reaches a trace row, and your last incident produced a typed parameter rather than a name.
+**Done when**, The second call on a live prompt reports cache tokens read, a runaway loop stops at five, a passport number never reaches a trace row, and your last incident produced a typed parameter rather than a name.
 
 ---
 

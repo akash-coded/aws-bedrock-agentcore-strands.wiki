@@ -1,14 +1,12 @@
 # Product manager · the journey, end to end
 
-<!-- tutorial:lesson -->*The short version is the lesson **[For product managers](https://akash-coded.github.io/aws-bedrock-agentcore-strands/learn/agentic-pdlc-for-product-managers/)** — the whole role in one sitting. This page goes deeper.*<!-- /tutorial:lesson -->
-
 **From a vibe to a number you can defend**
 
 8 steps · 50 sub-steps · 8 templates · 21 prompts
 
 This is the reading copy. The [interactive version](https://akash-coded.github.io/aws-bedrock-agentcore-strands/product-manager/) has a copy button on every template and prompt, which is what you want when you are actually doing the work.
 
-This page is the walk. For the standing definition of the job — what you own, what you may settle alone, what crosses your desk and how the role fails — see [Role Product Manager](Role-Product-Manager).
+This page is the walk. For the standing definition of the job, what you own, what you may settle alone, what crosses your desk and how the role fails, see [Role Product Manager](Role-Product-Manager).
 
 ---
 
@@ -31,18 +29,18 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 | # | Phase | Step | What it produces |
 | --- | --- | --- | --- |
-| 1 | P0 | [**Discover** — Turn the vibe into a measurement](#1--discover) | Pain register |
-| 2 | P0 | [**Qualify** — Decide whether this is AI at all](#2--qualify) | AI-fit decision record |
-| 3 | P0 | [**Frame** — Size the value and set the autonomy](#3--frame) | Value line + autonomy decision record |
-| 4 | P1 | [**Specify** — Write the spec a machine can build from](#4--specify) | Eight-field spec + acceptance bar sheet |
-| 5 | P1 | [**Plan** — Plan in bolts, not sprints](#5--plan) | Bolt plan |
-| 6 | P2 | [**Gate** — Hold the three gates that are yours](#6--gate) | Gate decision record |
-| 7 | P3 | [**Launch** — Shadow, then five percent, then widen](#7--launch) | Cut-over decision |
-| 8 | P3 | [**Learn** — Report two numbers and turn incidents into the next frame](#8--learn) | Two-number report · drift readout · next-P0 brief |
+| 1 | P0 | [**Discover**, Turn the vibe into a measurement](#1--discover) | Pain register |
+| 2 | P0 | [**Qualify**, Decide whether this is AI at all](#2--qualify) | AI-fit decision record |
+| 3 | P0 | [**Frame**, Size the value and set the autonomy](#3--frame) | Value line + autonomy decision record |
+| 4 | P1 | [**Specify**, Write the spec a machine can build from](#4--specify) | Eight-field spec + acceptance bar sheet |
+| 5 | P1 | [**Plan**, Plan in bolts, not sprints](#5--plan) | Bolt plan |
+| 6 | P2 | [**Gate**, Hold the three gates that are yours](#6--gate) | Gate decision record |
+| 7 | P3 | [**Launch**, Shadow, then five percent, then widen](#7--launch) | Cut-over decision |
+| 8 | P3 | [**Learn**, Report two numbers and turn incidents into the next frame](#8--learn) | Two-number report · drift readout · next-P0 brief |
 
 ## What is yours, and what is not
 
-| Yours to own | Not yours — stop signing these |
+| Yours to own | Not yours, stop signing these |
 | --- | --- |
 | The **intent** gate (is this worth doing at all? | **Behaviour** and **expansion** gates. Those are the QA lead's, and your name on them helps nobody |
 | The **release** gate) is it safe to show real users? | Pull request approvals you cannot evaluate |
@@ -57,7 +55,7 @@ Eight steps, and the four phases they sit in. Where the hard gate falls on your 
 
 ---
 
-> **P0 · Frame begins here** — *is this worth doing, is it AI at all, and how much may the machine do?*
+> **P0 · Frame begins here**, *is this worth doing, is it AI at all, and how much may the machine do?*
 
 ## 1 · Discover
 
@@ -69,12 +67,12 @@ Requests arrive as vibes. *Make rebooking smarter.* You cannot size a vibe, prio
 
 **What you actually do**
 
-1. **Find who actually holds the pain** — Not the person who raised the request. The frontline agent, the contact-centre lead, the passenger. Ask each of them to describe the last time it happened, not the general case.
-2. **Count it** — Cases per day or per week. If nobody knows, that is the first finding, and ops can usually produce it in an afternoon from a ticket export.
-3. **Cost it** — Minutes per case × loaded cost per minute, plus anything that leaks, a lost passenger, a goodwill credit, an SLA breach. Cost per case is the number you will be asked for and the one nobody has.
-4. **Find the evidence** — A ticket export, a call recording, a queue chart. One artefact a sceptic can open. An anecdote is not evidence; an anecdote with a number behind it is.
-5. **Write the one-line statement** — Who · how often · what it costs · the evidence. One line. If it takes a paragraph, you have two pains and should split them.
-6. **Refuse to open a spec until the line exists** — This is the discipline the step really is. Everything after this refers back to it, so a missing line becomes a missing justification at the funding conversation.
+1. **Find who actually holds the pain**: Not the person who raised the request. The frontline agent, the contact-centre lead, the passenger. Ask each of them to describe the last time it happened, not the general case.
+2. **Count it**: Cases per day or per week. If nobody knows, that is the first finding, and ops can usually produce it in an afternoon from a ticket export.
+3. **Cost it**: Minutes per case × loaded cost per minute, plus anything that leaks, a lost passenger, a goodwill credit, an SLA breach. Cost per case is the number you will be asked for and the one nobody has.
+4. **Find the evidence**: A ticket export, a call recording, a queue chart. One artefact a sceptic can open. An anecdote is not evidence; an anecdote with a number behind it is.
+5. **Write the one-line statement**: Who · how often · what it costs · the evidence. One line. If it takes a paragraph, you have two pains and should split them.
+6. **Refuse to open a spec until the line exists**: This is the discipline the step really is. Everything after this refers back to it, so a missing line becomes a missing justification at the funding conversation.
 
 **Where a model helps, and where it must not**
 
@@ -121,7 +119,7 @@ _Last updated: <date> · Owner: <name>_
 
 </details>
 
-<details><summary><b>Prompt · Deduplicate discovery notes, with credit</b> — After the interviews, before you write the register</summary>
+<details><summary><b>Prompt · Deduplicate discovery notes, with credit</b>, After the interviews, before you write the register</summary>
 
 ```text
 You are helping a product manager consolidate discovery notes.
@@ -143,7 +141,7 @@ TRANSCRIPTS:
 
 </details>
 
-<details><summary><b>Prompt · Turn a vibe into a measured statement</b> — You have one request and no numbers</summary>
+<details><summary><b>Prompt · Turn a vibe into a measured statement</b>, You have one request and no numbers</summary>
 
 ```text
 A stakeholder asked for: "<the vibe, verbatim>"
@@ -161,7 +159,7 @@ Context I have: <paste what you know>
 
 </details>
 
-<details><summary><b>Prompt · Cost-per-case arithmetic from a ticket export</b> — You have data and need the number defensible</summary>
+<details><summary><b>Prompt · Cost-per-case arithmetic from a ticket export</b>, You have data and need the number defensible</summary>
 
 ```text
 I have a ticket export at <path>. Columns: <list them>.
@@ -189,7 +187,7 @@ and the category filter.
 - Accepting 'everyone knows it is slow'. If nobody will name a number, the honest register entry is the number as UNKNOWN with a named owner and a date, not a guess dressed up as a finding.
 - Counting the saving and not the leak. The passenger who left is usually worth more than the minutes.
 
-**Done when** — Someone who was not in any of the interviews can read one line and tell you what the problem is, how big it is, and where the number came from.
+**Done when**, Someone who was not in any of the interviews can read one line and tell you what the problem is, how big it is, and where the number came from.
 
 ---
 
@@ -203,12 +201,12 @@ Leadership says agent-first. Half of what you are asked to build is a rule, and 
 
 **What you actually do**
 
-1. **Ask: is there a genuine judgement call?** — Something where two competent humans could reasonably differ. If the criteria are published and unambiguous, it is a rule, and code does rules perfectly and provably.
-2. **Ask: is the volume high enough?** — A probabilistic system carries fixed costs, evaluation, gates, a harness. Below some volume a person is simply cheaper, and saying so is a service to everyone.
-3. **Ask: is a wrong answer recoverable?** — If not, a person stays in the loop. This is not a maturity level you grow out of; it is a property of the action.
-4. **Classify into one of four builds** — Rule (code) · assisted (model drafts, person decides) · agentic with gates · fully agentic. Most real features are the middle two.
-5. **Write the verdict with its comparison line** — Record what you rejected and why. That line is your argument the next time the directive arrives, and it saves you re-running the analysis from memory.
-6. **Take it to the architect before design starts** — The verdict fixes the shape of the product. Changing it later means starting again, which is exactly why it is a hard gate.
+1. **Ask: is there a genuine judgement call?**: Something where two competent humans could reasonably differ. If the criteria are published and unambiguous, it is a rule, and code does rules perfectly and provably.
+2. **Ask: is the volume high enough?**: A probabilistic system carries fixed costs, evaluation, gates, a harness. Below some volume a person is simply cheaper, and saying so is a service to everyone.
+3. **Ask: is a wrong answer recoverable?**: If not, a person stays in the loop. This is not a maturity level you grow out of; it is a property of the action.
+4. **Classify into one of four builds**: Rule (code) · assisted (model drafts, person decides) · agentic with gates · fully agentic. Most real features are the middle two.
+5. **Write the verdict with its comparison line**: Record what you rejected and why. That line is your argument the next time the directive arrives, and it saves you re-running the analysis from memory.
+6. **Take it to the architect before design starts**: The verdict fixes the shape of the product. Changing it later means starting again, which is exactly why it is a hard gate.
 
 **Where a model helps, and where it must not**
 
@@ -254,7 +252,7 @@ _Decided: <date> · Decided by: <name> · Status: accepted / superseded_
 
 </details>
 
-<details><summary><b>Prompt · Triage a backlog for AI fit</b> — You have ten requests and an agent-first directive</summary>
+<details><summary><b>Prompt · Triage a backlog for AI fit</b>, You have ten requests and an agent-first directive</summary>
 
 ```text
 For each item below, answer these three questions IN ORDER and stop at the first "no":
@@ -278,7 +276,7 @@ ITEMS:
 
 </details>
 
-<details><summary><b>Prompt · Argue the opposite</b> — Before you commit to an agentic verdict</summary>
+<details><summary><b>Prompt · Argue the opposite</b>, Before you commit to an agentic verdict</summary>
 
 ```text
 I have concluded that <feature> should be built as <verdict>.
@@ -307,7 +305,7 @@ MY REASONING:
 - Answering question three with 'we would notice'. Noticing is not recovering. The test is whether the action can be undone, and how fast.
 - Recording the verdict without the rejected options. A verdict with no alternatives reads as a preference and gets re-litigated at the first incident.
 
-**Done when** — You can hand the record to a sceptical executive and they can see what you decided, what you rejected, and what would change your mind, without you in the room.
+**Done when**, You can hand the record to a sceptical executive and they can see what you decided, what you rejected, and what would change your mind, without you in the room.
 
 ---
 
@@ -321,12 +319,12 @@ Two numbers come out of this step and both get argued about later, so derive the
 
 **What you actually do**
 
-1. **Write the value line with real numbers** — cases × minutes saved × cost per minute, minus cases × run cost, minus the review load. Every term from the pain register. Nothing as an adjective.
-2. **Get the run cost from engineering** — Tokens per case, cached and routed. Early on this is an estimate; ask for the estimate and the assumption behind it, and re-ask once there is a real per-call log.
-3. **Add the review row, honestly** — What share of cases a human checks, and for how long. It is high in the first cycle and falls as the artefacts sharpen. Omitting it is what makes cycle two look like a regression when it is actually the recovery.
-4. **List the feature's actions, not the feature** — Show options · rebook same-day · rebook across partners · issue a refund. Autonomy is per action. A product-level autonomy level forces everything to the strictness of the riskiest action or the looseness of the safest.
-5. **Score each action on cost of a mistake and reversibility** — Reversibility is the hinge and the column that ends most arguments. Three executives stop disagreeing once the question is per action and the answer is derived.
-6. **Set the level, and the evidence that would raise it** — Levels rise on evidence, one step at a time, and an incident usually drops one. Write the raising condition down now, while nobody is under pressure.
+1. **Write the value line with real numbers**: cases × minutes saved × cost per minute, minus cases × run cost, minus the review load. Every term from the pain register. Nothing as an adjective.
+2. **Get the run cost from engineering**: Tokens per case, cached and routed. Early on this is an estimate; ask for the estimate and the assumption behind it, and re-ask once there is a real per-call log.
+3. **Add the review row, honestly**: What share of cases a human checks, and for how long. It is high in the first cycle and falls as the artefacts sharpen. Omitting it is what makes cycle two look like a regression when it is actually the recovery.
+4. **List the feature's actions, not the feature**: Show options · rebook same-day · rebook across partners · issue a refund. Autonomy is per action. A product-level autonomy level forces everything to the strictness of the riskiest action or the looseness of the safest.
+5. **Score each action on cost of a mistake and reversibility**: Reversibility is the hinge and the column that ends most arguments. Three executives stop disagreeing once the question is per action and the answer is derived.
+6. **Set the level, and the evidence that would raise it**: Levels rise on evidence, one step at a time, and an incident usually drops one. Write the raising condition down now, while nobody is under pressure.
 
 **Where a model helps, and where it must not**
 
@@ -385,7 +383,7 @@ involved by one, automatically.
 
 </details>
 
-<details><summary><b>Prompt · Build the value line, with sensitivity</b> — You have the pain register numbers</summary>
+<details><summary><b>Prompt · Build the value line, with sensitivity</b>, You have the pain register numbers</summary>
 
 ```text
 Compute a value line from these inputs and SHOW THE ARITHMETIC at each step.
@@ -411,7 +409,7 @@ Then:
 
 </details>
 
-<details><summary><b>Prompt · Draft the autonomy table</b> — You have the action list and need a first pass</summary>
+<details><summary><b>Prompt · Draft the autonomy table</b>, You have the action list and need a first pass</summary>
 
 ```text
 Here are the actions <feature> can take: <list them>.
@@ -433,7 +431,7 @@ Then list the questions I must answer before this table can be signed.
 
 </details>
 
-<details><summary><b>Prompt · Pressure-test an autonomy level</b> — Someone wants a level raised</summary>
+<details><summary><b>Prompt · Pressure-test an autonomy level</b>, Someone wants a level raised</summary>
 
 ```text
 An executive wants <action> raised from <level A> to <level B>, because
@@ -461,11 +459,11 @@ Our numbers: <cases in period>, <errors>, <damage per wrong>, <saving per right>
 - Setting autonomy from model capability. The question is never what it can do; it is what a mistake costs and whether you can undo it.
 - Omitting the review row to make cycle one look better. Cycle two then looks like a regression, and you spend the meeting explaining an artefact of your own reporting.
 
-**Done when** — Finance can change one assumption in your value line and see the answer move, and every action has a level that somebody derived rather than preferred.
+**Done when**, Finance can change one assumption in your value line and see the answer move, and every action has a level that somebody derived rather than preferred.
 
 ---
 
-> **P1 · Design & Spec begins here** — *what exactly is being built, and under whose authority?*
+> **P1 · Design & Spec begins here**, *what exactly is being built, and under whose authority?*
 
 ## 4 · Specify
 
@@ -477,13 +475,13 @@ A thirty-page PRD is read by nobody and interpreted differently by everyone, and
 
 **What you actually do**
 
-1. **Keep the three classical fields** — Title, value, acceptance. These do not change and the PRD already has them.
-2. **Add the five agentic fields** — The model's role · autonomy · the bar per slice · the fallback · the records it must write. Each has an owner: autonomy is yours, the bar is yours with QA, the fallback is the architect's, the records are the architect's.
-3. **Write acceptance in EARS, not prose** — WHEN a trigger AND a condition THE SYSTEM SHALL a behaviour, within a measure. Every 'should' in your criteria is a place the agent will invent something.
-4. **Add a BOUNDARY line per thing that must never happen** — Negative requirements are invisible to a model unless stated. *Never issue a refund without a named approver* is a boundary, and it also becomes a test.
-5. **Derive the bar per slice** — bar = damage / (damage + saving), per kind of case. A single bar for the whole feature is how the hard slice ships broken while the easy one waits.
-6. **Shard the PRD rather than delete it** — The thirty pages stay as the source. Use a cheap model to cut them into per-feature specs. The PRD is for humans and history; the spec is for building.
-7. **Run the reading test** — Hand the eight fields to someone who was not in the room and ask them to build it. Every question they ask is a field you have not finished.
+1. **Keep the three classical fields**: Title, value, acceptance. These do not change and the PRD already has them.
+2. **Add the five agentic fields**: The model's role · autonomy · the bar per slice · the fallback · the records it must write. Each has an owner: autonomy is yours, the bar is yours with QA, the fallback is the architect's, the records are the architect's.
+3. **Write acceptance in EARS, not prose**: WHEN a trigger AND a condition THE SYSTEM SHALL a behaviour, within a measure. Every 'should' in your criteria is a place the agent will invent something.
+4. **Add a BOUNDARY line per thing that must never happen**: Negative requirements are invisible to a model unless stated. *Never issue a refund without a named approver* is a boundary, and it also becomes a test.
+5. **Derive the bar per slice**: bar = damage / (damage + saving), per kind of case. A single bar for the whole feature is how the hard slice ships broken while the easy one waits.
+6. **Shard the PRD rather than delete it**: The thirty pages stay as the source. Use a cheap model to cut them into per-feature specs. The PRD is for humans and history; the spec is for building.
+7. **Run the reading test**: Hand the eight fields to someone who was not in the room and ask them to build it. Every question they ask is a field you have not finished.
 
 **Where a model helps, and where it must not**
 
@@ -557,7 +555,7 @@ Handed to <name> on <date>. Questions they asked:
 
 </details>
 
-<details><summary><b>Prompt · Shard a PRD into eight-field specs</b> — You have a long PRD and need per-feature specs</summary>
+<details><summary><b>Prompt · Shard a PRD into eight-field specs</b>, You have a long PRD and need per-feature specs</summary>
 
 ```text
 Below is a product requirements document.
@@ -583,7 +581,7 @@ PRD:
 
 </details>
 
-<details><summary><b>Prompt · Prose to EARS, with a ambiguity count</b> — Your criteria are full of 'should'</summary>
+<details><summary><b>Prompt · Prose to EARS, with a ambiguity count</b>, Your criteria are full of 'should'</summary>
 
 ```text
 Rewrite these acceptance criteria in EARS.
@@ -606,7 +604,7 @@ CRITERIA:
 
 </details>
 
-<details><summary><b>Prompt · The reading test, as an agent would fail it</b> — Before you hand the spec to engineering</summary>
+<details><summary><b>Prompt · The reading test, as an agent would fail it</b>, Before you hand the spec to engineering</summary>
 
 ```text
 You are a coding agent. You will build EXACTLY what this spec says and nothing
@@ -637,7 +635,7 @@ SPEC:
 - A single bar for the whole feature. The easy slice waits while the hard slice ships below its bar, and the average hides both.
 - Deleting the PRD. It is the source you shard from and the record of why; the spec is the thing you build from. They do different jobs.
 
-**Done when** — A coding agent and the QA lead both read the spec the same way, and neither has to ask you a question to start.
+**Done when**, A coding agent and the QA lead both read the spec the same way, and neither has to ask you a question to start.
 
 ---
 
@@ -651,12 +649,12 @@ When building is fast, the unit of planning shrinks to match. The agent builds a
 
 **What you actually do**
 
-1. **Cut the sprint's stories into daily slices** — Each must be shippable alone. Five stories usually become eight to twelve bolts, and the ones that will not split are the ones hiding two risks.
-2. **Put the walking skeleton on day one** — The thinnest end-to-end path with no model in it. It proves the pieces connect, which is the assumption every other bolt rests on, and it costs half a day.
-3. **Give each bolt exactly one unknown** — Then a day can fail for one reason and you know which. Two unknowns in a bolt means a day spent bisecting rather than building.
-4. **Hand the cut to the architect for dependency order** — You decide the cadence; they decide the order. This division matters: a plan ordered by business priority will schedule a gated write before the plug it needs.
-5. **Put the shadow run in the plan as a milestone** — Not a launch date. A window with a threshold. Fixing it now stops it being negotiated away later, when a date is under pressure.
-6. **Move the demo to every day** — Leadership asked for visibility, and a daily merged slice is better visibility than a rehearsed fortnightly demo.
+1. **Cut the sprint's stories into daily slices**: Each must be shippable alone. Five stories usually become eight to twelve bolts, and the ones that will not split are the ones hiding two risks.
+2. **Put the walking skeleton on day one**: The thinnest end-to-end path with no model in it. It proves the pieces connect, which is the assumption every other bolt rests on, and it costs half a day.
+3. **Give each bolt exactly one unknown**: Then a day can fail for one reason and you know which. Two unknowns in a bolt means a day spent bisecting rather than building.
+4. **Hand the cut to the architect for dependency order**: You decide the cadence; they decide the order. This division matters: a plan ordered by business priority will schedule a gated write before the plug it needs.
+5. **Put the shadow run in the plan as a milestone**: Not a launch date. A window with a threshold. Fixing it now stops it being negotiated away later, when a date is under pressure.
+6. **Move the demo to every day**: Leadership asked for visibility, and a daily merged slice is better visibility than a rehearsed fortnightly demo.
 
 **Where a model helps, and where it must not**
 
@@ -707,7 +705,7 @@ Daily: what merged yesterday. Weekly: the two numbers.
 
 </details>
 
-<details><summary><b>Prompt · Cut stories into bolts</b> — You have a sprint backlog and need daily slices</summary>
+<details><summary><b>Prompt · Cut stories into bolts</b>, You have a sprint backlog and need daily slices</summary>
 
 ```text
 Cut these stories into bolts. A bolt is a thin slice that can be built, tested and
@@ -731,7 +729,7 @@ STORIES:
 
 </details>
 
-<details><summary><b>Prompt · Draft tomorrow's story file</b> — The bolt is chosen and engineering needs a self-contained brief</summary>
+<details><summary><b>Prompt · Draft tomorrow's story file</b>, The bolt is chosen and engineering needs a self-contained brief</summary>
 
 ```text
 Write an agent-ready story file for this bolt. It must be buildable with NO chat
@@ -762,13 +760,13 @@ CONTEXT LAYERS: <paths>
 - A bolt with two unknowns. When the day fails you spend the next one bisecting, which is the cost the whole practice exists to avoid.
 - Letting the shadow run become a date. It is a window with a threshold; as a date it will lose the argument to the launch the first time they conflict.
 
-**Done when** — Every bolt in the plan can be built on its scheduled day without waiting for anything, and the walking skeleton is on day one.
+**Done when**, Every bolt in the plan can be built on its scheduled day without waiting for anything, and the walking skeleton is on day one.
 
 ---
 
-> **P2 · Build & Prove begins here** — *does it meet the bar, slice by slice?*
+> **P2 · Build & Prove begins here**, *does it meet the bar, slice by slice?*
 
-> ⛔ **The hard gate — P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without — [why](The-Agentic-PDLC).
+> ⛔ **The hard gate. P1 to P2.** Everything past this point depends on the spec, the acceptance bar per slice and the authority budget being signed. It is the one crossing nothing downstream survives without. [why](The-Agentic-PDLC).
 
 ## 6 · Gate
 
@@ -780,12 +778,12 @@ Five gates exist across the lifecycle and you own three. A gate is a decision wi
 
 **What you actually do**
 
-1. **Claim intent, plan and release; decline the other two** — Behaviour and expansion belong to the QA lead. Ask to be removed from those sign-offs. Your name on a judgement you cannot make weakens every gate you do hold.
-2. **Write the evidence line for each gate before you need it** — Intent: pain register, AI-fit verdict, value line. Plan: bolt cut, authority budget, gate map. Release: shadow comparison, rollback rehearsed. Empty evidence line, no gate.
-3. **Audit last month's approvals** — List them and strike the ones you could not evaluate. The list is usually longer than expected and it is the fastest way to make this concrete with your team.
-4. **Read the eval readout in the shape of your bar sheet** — Per slice, against its bar, with the lower bound. Not one percentage. You do not need to understand the harness; you need the readout in the shape of the artefact you wrote.
-5. **Write down the rejection rule** — Any slice below its bar rejects the change, however good the headline. Written down once, it stops being re-argued per release.
-6. **Make a drift alert re-open the release gate** — Automatically. This is what turns a chart into a control, and it is a one-line policy decision that you own.
+1. **Claim intent, plan and release; decline the other two**: Behaviour and expansion belong to the QA lead. Ask to be removed from those sign-offs. Your name on a judgement you cannot make weakens every gate you do hold.
+2. **Write the evidence line for each gate before you need it**: Intent: pain register, AI-fit verdict, value line. Plan: bolt cut, authority budget, gate map. Release: shadow comparison, rollback rehearsed. Empty evidence line, no gate.
+3. **Audit last month's approvals**: List them and strike the ones you could not evaluate. The list is usually longer than expected and it is the fastest way to make this concrete with your team.
+4. **Read the eval readout in the shape of your bar sheet**: Per slice, against its bar, with the lower bound. Not one percentage. You do not need to understand the harness; you need the readout in the shape of the artefact you wrote.
+5. **Write down the rejection rule**: Any slice below its bar rejects the change, however good the headline. Written down once, it stops being re-argued per release.
+6. **Make a drift alert re-open the release gate**: Automatically. This is what turns a chart into a control, and it is a one-line policy decision that you own.
 
 **Where a model helps, and where it must not**
 
@@ -841,7 +839,7 @@ overall number says.
 
 </details>
 
-<details><summary><b>Prompt · Per-slice release readout</b> — QA hands you a score and you need to decide</summary>
+<details><summary><b>Prompt · Per-slice release readout</b>, QA hands you a score and you need to decide</summary>
 
 ```text
 Compare this evaluation output against my acceptance bars.
@@ -864,7 +862,7 @@ RESULTS: <paste>
 
 </details>
 
-<details><summary><b>Prompt · Audit my own approvals</b> — You suspect you are signing things you cannot judge</summary>
+<details><summary><b>Prompt · Audit my own approvals</b>, You suspect you are signing things you cannot judge</summary>
 
 ```text
 Here are the approvals I gave last month: <paste list>.
@@ -889,11 +887,11 @@ Then give me the short script I can use to hand the wrong ones back.
 - Accepting a single accuracy number. The slice that carries the risk is always the one the average hides.
 - Treating a gate as a meeting. A gate is a name and an evidence line; the meeting is optional.
 
-**Done when** — Every release has three named decisions with evidence attached, and you have been removed from the two sign-offs that were never yours.
+**Done when**, Every release has three named decisions with evidence attached, and you have been removed from the two sign-offs that were never yours.
 
 ---
 
-> **P3 · Run & Learn begins here** — *is it still doing what we launched, and what did it cost?*
+> **P3 · Run & Learn begins here**, *is it still doing what we launched, and what did it cost?*
 
 ## 7 · Launch
 
@@ -905,12 +903,12 @@ Never switch on with nothing to compare against. A shadow run puts the agent bes
 
 **What you actually do**
 
-1. **Put a shadow window in the plan before any switch-on date exists** — Fourteen days is a common default. Fixing it early stops it being negotiated away when a launch date is under pressure.
-2. **Set the threshold, and the money exception** — 95% agreement per slice is a reasonable default. Money actions are excluded from automatic agreement and stay gated regardless of what the shadow shows.
-3. **Compare per slice, decision by decision** — Overall agreement of 96% can sit on top of 64% on refunds. The headline is the trap.
-4. **Read every disagreement in the first week** — Personally. The disagreements are the cheapest product research you will ever get, and half of them are the humans being wrong, which is also a finding.
-5. **Rehearse the rollback before the cut-over** — Not during. With a flag-driven shadow path the rollback is the flag, and you should have watched someone throw it.
-6. **Widen on evidence, slice by slice** — Compute how long each share needs: days = cases needed / (share × cases per day). A small share is the safe place to start and a slow place to learn, which is why you widen.
+1. **Put a shadow window in the plan before any switch-on date exists**: Fourteen days is a common default. Fixing it early stops it being negotiated away when a launch date is under pressure.
+2. **Set the threshold, and the money exception**: 95% agreement per slice is a reasonable default. Money actions are excluded from automatic agreement and stay gated regardless of what the shadow shows.
+3. **Compare per slice, decision by decision**: Overall agreement of 96% can sit on top of 64% on refunds. The headline is the trap.
+4. **Read every disagreement in the first week**: Personally. The disagreements are the cheapest product research you will ever get, and half of them are the humans being wrong, which is also a finding.
+5. **Rehearse the rollback before the cut-over**: Not during. With a flag-driven shadow path the rollback is the flag, and you should have watched someone throw it.
+6. **Widen on evidence, slice by slice**: Compute how long each share needs: days = cases needed / (share × cases per day). A small share is the safe place to start and a slow place to learn, which is why you widen.
 
 **Where a model helps, and where it must not**
 
@@ -967,7 +965,7 @@ _Shadow window: <start> to <end> (<n> days) · Decided: <date> · By: <name>_
 
 </details>
 
-<details><summary><b>Prompt · Nightly shadow comparison spec</b> — Setting up the shadow run</summary>
+<details><summary><b>Prompt · Nightly shadow comparison spec</b>, Setting up the shadow run</summary>
 
 ```text
 Write the spec for a nightly job comparing an agent's shadow decisions against the
@@ -989,7 +987,7 @@ Our slices: <list>. Our data: <where the decisions are logged>.
 
 </details>
 
-<details><summary><b>Prompt · Cluster the disagreements</b> — You have a week of shadow output</summary>
+<details><summary><b>Prompt · Cluster the disagreements</b>, You have a week of shadow output</summary>
 
 ```text
 Here are <n> cases where the agent and the human desk disagreed.
@@ -1007,7 +1005,7 @@ DISAGREEMENTS:
 
 </details>
 
-<details><summary><b>Prompt · Widening schedule arithmetic</b> — Shadow passed and you need a credible plan</summary>
+<details><summary><b>Prompt · Widening schedule arithmetic</b>, Shadow passed and you need a credible plan</summary>
 
 ```text
 Compute a widening schedule.
@@ -1039,7 +1037,7 @@ Slices, observed scores, bars, cases/day: <paste>
 - A three-day shadow as a formality. It contains no weekend and no disruption day, so it buys false confidence at full price.
 - Reading only the aggregate agreement. The slice with the money in it is small, and small slices disappear into averages.
 
-**Done when** — You can tell the sponsor what share of traffic the agent handles, what evidence earned it, and how fast you can take it back.
+**Done when**, You can tell the sponsor what share of traffic the agent handles, what evidence earned it, and how fast you can take it back.
 
 ---
 
@@ -1053,13 +1051,13 @@ This is the step that decides whether the programme survives. A first cycle can 
 
 **What you actually do**
 
-1. **Take the baseline before the pilot** — An afternoon's work, and worthless afterwards. This is the single most commonly skipped step in the whole role, and it is unrecoverable once the pilot has started.
-2. **Report time saved and money spent, together, always** — Plus two rows that keep them honest: review hours added, and re-runs. The programme is cancelled on the number you hid, never on the one you showed.
-3. **State the trajectory, not just the point** — Cost turns positive from cycle two as the review load falls. Say so in cycle one, with the expected number, so cycle two is a confirmation rather than a surprise.
-4. **Chart one output mix weekly** — The one that would embarrass you if it drifted. A probabilistic system changes behaviour when the world shifts under it, with no deploy and no error.
-5. **Set the drift alert, and wire it to the release gate** — Five percent week over week as a starting default. The wiring is what makes it a control rather than a chart nobody opens.
-6. **Rewrite every incident as a brief** — Pain, evidence, the missing enforced control, the fix, the value. A postmortem that produces a name has not finished; one that produces a control has.
-7. **Run the maturity self-check, honestly** — Six controls, present or absent. Your level is how many you have; your next step is the first one you do not. It replaces the tool-count metric, which rewards the least mature behaviour available.
+1. **Take the baseline before the pilot**: An afternoon's work, and worthless afterwards. This is the single most commonly skipped step in the whole role, and it is unrecoverable once the pilot has started.
+2. **Report time saved and money spent, together, always**: Plus two rows that keep them honest: review hours added, and re-runs. The programme is cancelled on the number you hid, never on the one you showed.
+3. **State the trajectory, not just the point**: Cost turns positive from cycle two as the review load falls. Say so in cycle one, with the expected number, so cycle two is a confirmation rather than a surprise.
+4. **Chart one output mix weekly**: The one that would embarrass you if it drifted. A probabilistic system changes behaviour when the world shifts under it, with no deploy and no error.
+5. **Set the drift alert, and wire it to the release gate**: Five percent week over week as a starting default. The wiring is what makes it a control rather than a chart nobody opens.
+6. **Rewrite every incident as a brief**: Pain, evidence, the missing enforced control, the fix, the value. A postmortem that produces a name has not finished; one that produces a control has.
+7. **Run the maturity self-check, honestly**: Six controls, present or absent. Your level is how many you have; your next step is the first one you do not. It replaces the tool-count metric, which rewards the least mature behaviour available.
 
 **Where a model helps, and where it must not**
 
@@ -1126,7 +1124,7 @@ A drift alert re-opens the release gate automatically. Last triggered: <date / n
 
 </details>
 
-<details><summary><b>Prompt · Build the two-number report</b> — End of cycle, from the engineering ledger</summary>
+<details><summary><b>Prompt · Build the two-number report</b>, End of cycle, from the engineering ledger</summary>
 
 ```text
 Build a two-number cycle report from this ledger.
@@ -1151,7 +1149,7 @@ LEDGER:
 
 </details>
 
-<details><summary><b>Prompt · Postmortem to next-P0 brief</b> — After an incident, while the room is still arguing</summary>
+<details><summary><b>Prompt · Postmortem to next-P0 brief</b>, After an incident, while the room is still arguing</summary>
 
 ```text
 Turn this incident into a P0 brief. Use EXACTLY this structure:
@@ -1175,7 +1173,7 @@ INCIDENT:
 
 </details>
 
-<details><summary><b>Prompt · The sceptical CFO rehearsal</b> — Before the steering meeting</summary>
+<details><summary><b>Prompt · The sceptical CFO rehearsal</b>, Before the steering meeting</summary>
 
 ```text
 You are a sceptical CFO. Here is my cycle report: <paste>.
@@ -1203,7 +1201,7 @@ Do not be polite.
 - Withholding the cost number while it is still bad, meaning to show it once it improves. That is the exact sequence that gets programmes cancelled, and it is usually done by people trying to protect them.
 - Counting AI tool adoption as maturity. It rewards the least mature behaviour available; nine tools with no gates is level one.
 
-**Done when** — Your sponsor has never learned a number about this programme from someone other than you.
+**Done when**, Your sponsor has never learned a number about this programme from someone other than you.
 
 ---
 
