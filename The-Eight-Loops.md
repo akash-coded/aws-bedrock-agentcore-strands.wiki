@@ -6,7 +6,7 @@ Four phases are a line. Eight loops are what make it a ring. Each loop **opens**
 in another, and has exactly one accountable owner. A programme that runs the phases but not the loops
 ships once and then drifts.
 
-Walk them live on the [Loop Map](https://akash-coded.github.io/aws-bedrock-agentcore-strands/simulator/#/loopmap).
+Walk them live on the [Loop Map](https://akash-coded.github.io/aws-bedrock-agentcore-strands/workbench/#/loopmap).
 
 ---
 
@@ -122,10 +122,10 @@ asked what was missing, and both turned out to be sensitivity points.
 
 **Run it:** [How to Run an NFR Workshop](How-to-Run-an-NFR-Workshop) ·
 [Journey: Solution architect](Journey-Solution-Architect) ·
-[simulation](https://akash-coded.github.io/aws-bedrock-agentcore-strands/simulator/#/simulations/nfr)
+[simulation](https://akash-coded.github.io/aws-bedrock-agentcore-strands/workbench/#/simulations/nfr)
 
 *Lineage: utility trees and sensitivity points from ATAM (Kazman, Klein and Clements, SEI, 2000);
-six-part quality attribute scenarios from Bass, Clements and Kazman. The chain is the playbook's.*
+six-part quality attribute scenarios from Bass, Clements and Kazman. The chain is the manual's.*
 
 ---
 
@@ -196,10 +196,10 @@ SPEC:
 
 **Run it:** [Role: Product manager](Role-Product-Manager) ·
 [Journey: Product manager](Journey-Product-Manager) ·
-[episode](https://akash-coded.github.io/aws-bedrock-agentcore-strands/simulator/#/episode/spec1)
+[episode](https://akash-coded.github.io/aws-bedrock-agentcore-strands/workbench/#/episode/spec1)
 
 *Lineage: EARS (Mavin, Wilkinson, Harwood and Novak, Rolls-Royce, 2009). The eight fields and the bar
-per slice are the playbook's.*
+per slice are the manual's.*
 
 ---
 
@@ -237,7 +237,7 @@ attached is a decision that cannot be wrong, which is not the same as a decision
 
 **Run it:** [How to Choose Build, Buy or Borrow](How-to-Choose-Build-Buy-or-Borrow) ·
 [Journey: Solution architect](Journey-Solution-Architect) ·
-[episode](https://akash-coded.github.io/aws-bedrock-agentcore-strands/simulator/#/episode/adr1)
+[episode](https://akash-coded.github.io/aws-bedrock-agentcore-strands/workbench/#/episode/adr1)
 
 *Lineage: architecture decision records (Nygard, 2011); ATAM sensitivity and trade-off points; Conway's
 law (1968) for the weight given to team skills.*
@@ -281,7 +281,7 @@ have cost a day on bolt one costs a fortnight with five bolts built on top of it
 [Journey: Engineering lead](Journey-Engineering-Lead)
 
 *Lineage: the walking skeleton (Cockburn, Crystal Clear, 2004); the bolt comes from the AWS
-AI-Driven Development Lifecycle. One risk per bolt is the playbook's.*
+AI-Driven Development Lifecycle. One risk per bolt is the manual's.*
 
 ---
 
@@ -603,7 +603,7 @@ discounted to nothing regardless of how real it was.
 [The Evidence Pack](The-Evidence-Pack)
 
 *Lineage: stage-gate systems (Cooper, 1990); paired indicators (Grove, 1983); Goodhart's law (1975).
-The hard and soft split and the two-number report are the playbook's.*
+The hard and soft split and the two-number report are the manual's.*
 
 ---
 
