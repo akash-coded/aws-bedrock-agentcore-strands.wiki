@@ -56,9 +56,9 @@ why they take a fortnight rather than an hour. Expect the argument; it is the mo
 
 | The model | What a good engineer already believes | Why it takes a fortnight |
 | --- | --- | --- |
-| **3 · A hold is a lever** | A human check is friction, and removing it is progress | It asks you to *add* a step in order to ship sooner, which sounds like a contradiction right up until somebody does the arithmetic out loud |
-| **5 · The average hides the slice** | A single quality number is how you report progress | It makes the number you already publish the wrong number, in public, in front of the people you published it to |
-| **10 · Depth is a dial** | A process applied unevenly is a process nobody follows | It asks a senior person to judge per change rather than write a policy, and that judgement cannot be delegated to a template |
+| **3 · Use a human hold to lower the bar, not to slow the line** | A human check is friction, and removing it is progress | It asks you to *add* a step in order to ship sooner, which sounds like a contradiction right up until somebody does the arithmetic out loud |
+| **5 · Read quality per slice, never as one average** | A single quality number is how you report progress | It makes the number you already publish the wrong number, in public, in front of the people you published it to |
+| **10 · Set the depth of process per change, not per programme** | A process applied unevenly is a process nobody follows | It asks a senior person to judge per change rather than write a policy, and that judgement cannot be delegated to a template |
 
 ---
 
@@ -246,7 +246,7 @@ Where you meet it: [What crosses each hand-off](https://github.com/akash-coded/a
 
 **The mistake it prevents.** Believing that “nothing changed” means nothing changed, and treating post-launch quality as a testing problem rather than an operational one.
 
-**The part that is easy to miss.** Watch the *output mix*, not the accuracy: accuracy needs labels and arrives late. And watch two thresholds: the week-on-week step, and the level against a frozen baseline, because a slide of two points a week never trips a five percent rule and still moves you thirty points in a quarter.
+**The part that is easy to miss.** Watch the *output mix*, not the accuracy: accuracy needs labels and arrives late. And watch two thresholds: the week-on-week step, and the level against a frozen baseline, because a slide of two points a week never trips a five percent rule and still moves you twenty-six points in a quarter.
 
 **Landed when:** You treat an output distribution as a business metric, and you know what automatically re-opens your release gate.
 
